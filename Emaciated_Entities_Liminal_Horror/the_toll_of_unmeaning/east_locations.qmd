@@ -63,7 +63,7 @@ In the centre the flowers are an all consuming black, made darker by the encircl
 </div>
 <div class="g-col">
 A large open space of grass with scatterings of trees. 
-A darkness you've never known before descends from the sky.
+A deafening darkness descends from the sky.
 No stars, no moon, no light fills the void.
 
 - For those who watch the sky they will hear the sound of a bell come from space.
@@ -98,8 +98,7 @@ Its emitter shrouded by the quivering flower buds.
 <div class="g-col">
 A grainy cacophony loudly blares out from the 13th century Manor house. 
 A path flanked by [Red bugloss](https://en.wikipedia.org/wiki/Echium_wildpretii) leads to its grand entrance.
-These towering tapering plants of thin long succulent leaves transition to a beautiful full covering of small sunset red flowers.
-Even now they are covered in ravenous buzzing honey bees.
+They are towering tapering plants covered in small sunset flowers beset by ravenous buzzing honey bees.
 
 - How do the investigators intend to traverse the large house?
 - The cacophony only becomes louder and more disorienting as it reverberates within its maze like halls.
@@ -110,6 +109,28 @@ Even now they are covered in ravenous buzzing honey bees.
 - [Red bugloss](https://en.wikipedia.org/wiki/Echium_wildpretii) are valued by beekeepers for their high nectar content.
 </div>
 </div>
+
+### Gramophone head
+
+__STR__: 10 __DEX__: 12 __CTRL__: 6<br> 
+__HP__: 4
+
+Vinyl discus (d6)
+
+- Once a man called [Emile](/the_toll_of_unmeaning/connections.qmd#emile).
+- Pocket watch and waistcoat attired human with the head of a gramophone.
+- A record spins letting out a voracious cacophony, a keen ear may hear a reversed voice.
+- A hot headed individual who is angered by those who don’t listen.
+-   __Special ability__: Post deciphered the gramophone will frantically speed up until it catches fire and explodes, killing Gramophone head. Onlookers will be dealt d6 stress.
+
+Possible solutions: 
+
+1. Record the noise then reverse the recording.
+2. Physically spin the record in reverse.
+
+Ritual step:
+
+> “The fourth step is to play a heptatonic scale.”
 
 ## (7) Rare Space Garden {.h2centre}
 
@@ -127,16 +148,30 @@ Crown of lashes and murderous actions make them the new king conquerors of this 
 - [Rotary Phone Head](/the_toll_of_unmeaning/the_guillotined.qmd) sits on a bench waiting in the shadows. With a rustle they will quickly hide when investigators approach.
   - From then on Rotary phone head is activated and will stalk the investigators, attempting to ambush any isolated investigators at other locations.
   - The bench is dedicated to his wife Cherry.
-- [Venus flytrap](https://en.wikipedia.org/wiki/Venus_flytrap)
-  - Multiple shoots burst greedily from the ground, each topped with a taco like head crowned with lashes of its own flesh.
 </div>
 </div>
 
-- [Darwin's slippers](https://en.wikipedia.org/wiki/Calceolaria_uniflora)
-  - A low rock bound plant with flowers that look like happy little aliens.
-- [Doll's eyes](https://en.wikipedia.org/wiki/Actaea_pachypoda)
-  - An ornamental plant with long magenta stems. Perpendicular growths are capped with pure white berries containing a watching black dot.
-  - All parts are toxic. Berries contain cardiac toxins that can lead to cardiac arrest and death.
+### Rotary phone head
+
+__STR__: 6 __DEX__: 6 __CTRL__: 6 
+__HP__: 2
+
+Phone cable (d6)
+
+- Once a man called [Almon](/the_toll_of_unmeaning/connections.qmd#almon).
+- An old decrepit human with a rotary phone for a head, the landline connecting to the back of their neck. 
+- The phone constantly rings but the receiver only provides garbled speech.
+- Hide and ambush loners.
+-   __Special ability__: Post deciphered they will rip off their phone head and dash away only to hunt the investigators when they least expect it.
+
+Possible solutions: 
+
+1. Replace old phone with newer phone.
+2. Repair rotary phone.
+
+Ritual step:
+
+> “The third step is to lay seven flowers below the bell.”
 
 ## (8) Sakura Cherry Garden {.h2centre}
 
@@ -180,9 +215,30 @@ It wears a waistcoat and shirt over its lithe torso and a typewriter above it.
 - [Buddha's hand](https://en.wikipedia.org/wiki/Buddha%27s_hand)
   - A citron tree with thick rinded lemon-like fruit that split into a multitude of tentacles.
   - The fruit is fragrant, containing edible rind and pith but no pulp or juice.
+</div>
+</div>
 
-</div>
-</div>
+### Typewriter head
+
+**STR**: 8 **DEX**: 10 **CTRL**: 14  <br>
+**HP**: 3
+
+Typewriter clatter (d4 Stress)
+
+- Once a man called [Chris](/the_toll_of_unmeaning/connections.qmd#chris).
+- Anxious analog tech hipster turned typewriter headed abomination. 
+- Their gnashing teeth now replaced by the clattering of keys.
+- They have become their own passion manifest, they are friendly. 
+-   __Special ability__: Post deciphered they will amiably follow and help the investigators. Easily stressed, when they lose CTRL and fail their CTRL save, they perform their Typewriter clatter.
+
+Possible solutions: 
+
+1. Provide paper to type out its message.
+2. Watch the keys and note the spelt out words.
+
+Ritual step:
+
+> “The fifth step is to recite a heptasylabillic poem.”
 
 ## (10) Witcher’s Wood {.h2centre}
 

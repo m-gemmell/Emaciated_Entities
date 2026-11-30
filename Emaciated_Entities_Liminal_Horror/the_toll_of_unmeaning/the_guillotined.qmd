@@ -18,6 +18,7 @@ __HP__: 2
 
 Phone cable (d6)
 
+- Once a man called [Almon](/the_toll_of_unmeaning/connections.qmd#almon).
 - An old decrepit human with a rotary phone for a head, the landline connecting to the back of their neck. 
 - The phone constantly rings but the receiver only provides garbled speech.
 - Hide and ambush loners.
@@ -35,6 +36,7 @@ Possible solutions:
 
 Typewriter clatter (d4 Stress)
 
+- Once a man called [Chris](/the_toll_of_unmeaning/connections.qmd#chris).
 - Anxious analog tech hipster turned typewriter headed abomination. 
 - Their gnashing teeth now replaced by the clattering of keys.
 - They have become their own passion manifest, they are friendly. 
@@ -52,6 +54,7 @@ __HP__: 4
 
 Vinyl discus (d6)
 
+- Once a man called [Emile](/the_toll_of_unmeaning/connections.qmd#emile).
 - Pocket watch and waistcoat attired human with the head of a gramophone.
 - A record spins letting out a voracious cacophony, a keen ear may hear a reversed voice.
 - A hot headed individual who is angered by those who don’t listen.
@@ -69,6 +72,7 @@ HP: 6
 
 Steam blast (d6, *blast*)
 
+- Once a woman called [Georgina](/the_toll_of_unmeaning/connections.qmd#georgina).
 - Trainspotter with the head of a steam whistle. 
 - Its whistle echoes in the fog of steam it constantly emits.
 - It wants to see and so tries to rid itself of its steam. It cannot do this alone.
@@ -86,6 +90,7 @@ __HP__: 3
 
 Nails on a chalkboard (d4 Stress)
 
+- Once a woman called [Jamie](/the_toll_of_unmeaning/connections.qmd#jamie).
 - A professor with the head of a chalkboard. 
 - It constantly scratches at its chalkboard face letting out a repulsive screech.
 - The black board is covered in scribbles of white chalk layered on top of each other.
@@ -104,6 +109,7 @@ __HP__: 6
 
 TV glow (d6, *targets DEX*)
 
+- Once a woman called [Julie](/the_toll_of_unmeaning/connections.qmd#julie).
 - Once a fitness and dance instructor they are now weighed down with the head of a heavy CRT TV. 
 - Pure static is a poor substitute for the music of their soul.
 - Loves being the centre of attention, good boys and girls sit and watch TV.

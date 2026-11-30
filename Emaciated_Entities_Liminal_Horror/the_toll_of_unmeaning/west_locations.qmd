@@ -27,9 +27,31 @@ The soloist a crouched figure, the instruments its own head and deeply chipped f
 - [Chalkboard head](/the_toll_of_unmeaning/the_guillotined.qmd#chalkboard-head) frantically scratches at its own face trying to clear the chalk so it can hear its own thoughts.
 - The two dead ends lead deep into the forest.
   - Characters who try to leave out one dead end will eventually find themselves returning via the other dead end.
+</div>
+</div>
 
-</div>
-</div>
+### Chalkboard head
+
+__STR__: 10 __DEX__: 10 __CTRL__: 10<br> 
+__HP__: 3
+
+Nails on a chalkboard (d4 Stress)
+
+- Once a woman called [Jamie](/the_toll_of_unmeaning/connections.qmd#jamie).
+- A professor with the head of a chalkboard. 
+- It constantly scratches at its chalkboard face letting out a repulsive screech.
+- The black board is covered in scribbles of white chalk layered on top of each other.
+- Trapped in their own thoughts they fight to regain their humanity.
+-   __Special ability__: Post deciphered the chalk rapidly builds up, covering their body only for them to transform into a heap of chalk powder.
+
+Possible solutions: 
+
+1. Clean the chalkboard.
+2. Give them a different colour of chalk to write on their face with.
+
+Ritual step:
+
+> “The sixth step is to draw 7 concentric rings below the bell.”
 
 ## (2) Boardwalk {.h2centre}
 
@@ -63,6 +85,28 @@ Their elongated mouths overflow with water and bugs that constantly drip onto th
   - A thin waxy tendril descends before sharply bending up as it turns to a vein covered pitcher. A lid casts a shadow over a lipped opening.
 </div>
 </div>
+
+### Steam whistle head
+
+__STR__: 12 __DEX__: 6 __CTRL__: 10<br>
+HP: 6
+
+Steam blast (d6, *blast*)
+
+- Once a woman called [Georgina](/the_toll_of_unmeaning/connections.qmd#georgina).
+- Trainspotter with the head of a steam whistle. 
+- Its whistle echoes in the fog of steam it constantly emits.
+- It wants to see and so tries to rid itself of its steam. It cannot do this alone.
+-   __Special ability__: Post deciphered will demand for train tickets from nearby individuals. Will attack those without.
+
+Possible situations: 
+
+1. Bring onto the mini train to hear the message in the form of a train announcement.
+2. Stop its production of steam so it can spot trains again.
+
+Ritual step:
+
+> “The seventh step is for the bell to be rung seven times.”
 
 ## (4) Domesday yew {.h2centre}
 
@@ -110,6 +154,28 @@ The television topped individual sways their hands as if orchestrating the perfo
   - Trees that live in brackish water. Their tough roots rise out of the soil and water as if many trees bend and conjoin into one.
 </div>
 </div>
+
+### CRT TV head
+
+__STR__: 12 __DEX__: 14 __CTRL__: 6<br>
+__HP__: 6
+
+TV glow (d6, *targets DEX*)
+
+- Once a woman called [Julie](/the_toll_of_unmeaning/connections.qmd#julie).
+- Once a fitness and dance instructor they are now weighed down with the head of a heavy CRT TV. 
+- Pure static is a poor substitute for the music of their soul.
+- Loves being the centre of attention, good boys and girls sit and watch TV.
+-   __Special ability__: Post deciphered the TV will gain reception and flick rapidly through channels across the world, it will look for a reflection to watch its own face.
+
+Possible solutions: 
+
+1. Create a makeshift antenna (metal hanger, paperclips etc) and attach onto the TV.
+2. Percussive maintenance, reduce its STR stat by any amount.
+
+Ritual step:
+
+> “The second step is for everyone to touch the ground seven times.”
 
 ## (6) Jubilee Pond {.h2centre}
 
