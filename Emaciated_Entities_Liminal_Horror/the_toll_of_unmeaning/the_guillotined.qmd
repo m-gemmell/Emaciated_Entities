@@ -13,6 +13,8 @@ For more information on who The Guillotined were please see the [connections pag
 
 ### Rotary phone head
 
+<div class="grid-text-pic">
+<div class="g-col">
 __STR__: 6 __DEX__: 6 __CTRL__: 6 
 __HP__: 2
 
@@ -28,9 +30,16 @@ Possible solutions:
 
 1. Replace old phone with newer phone.
 2. Repair rotary phone.
+</div>
+<div class="g-col">
+
+</div>
+</div>
 
 ### Typewriter head
 
+<div class="grid-text-pic">
+<div class="g-col">
 **STR**: 8 **DEX**: 10 **CTRL**: 14  <br>
 **HP**: 3
 
@@ -46,9 +55,16 @@ Possible solutions:
 
 1. Provide paper to type out its message.
 2. Watch the keys and note the spelt out words.
+</div>
+<div class="g-col">
+
+</div>
+</div>
 
 ### Gramophone head
 
+<div class="grid-text-pic">
+<div class="g-col">
 __STR__: 10 __DEX__: 12 __CTRL__: 6<br> 
 __HP__: 4
 
@@ -64,9 +80,16 @@ Possible solutions:
 
 1. Record the noise then reverse the recording.
 2. Physically spin the record in reverse.
+</div>
+<div class="g-col">
+
+</div>
+</div>
 
 ### Steam whistle head
 
+<div class="grid-text-pic">
+<div class="g-col">
 __STR__: 12 __DEX__: 6 __CTRL__: 10<br>
 HP: 6
 
@@ -78,13 +101,20 @@ Steam blast (d6, *blast*)
 - It wants to see and so tries to rid itself of its steam. It cannot do this alone.
 -   __Special ability__: Post deciphered will demand for train tickets from nearby individuals. Will attack those without.
 
-Possible situations: 
+Possible solutions: 
 
-1. Bring onto the mini train to hear the message in the form of a train announcement.
+1. Bring onto the mini train to hear the Ritual Step in the form of a train announcement.
 2. Stop its production of steam so it can spot trains again.
+</div>
+<div class="g-col">
+
+</div>
+</div>
 
 ### Chalkboard head
 
+<div class="grid-text-pic">
+<div class="g-col">
 __STR__: 10 __DEX__: 10 __CTRL__: 10<br> 
 __HP__: 3
 
@@ -93,7 +123,7 @@ Nails on a chalkboard (d4 Stress)
 - Once a woman called [Jamie](/the_toll_of_unmeaning/connections.qmd#jamie).
 - A professor with the head of a chalkboard. 
 - It constantly scratches at its chalkboard face letting out a repulsive screech.
-- The black board is covered in scribbles of white chalk layered on top of each other.
+- The chalkboard is covered in scribbles of white chalk layered on top of each other.
 - Trapped in their own thoughts they fight to regain their humanity.
 -   __Special ability__: Post deciphered the chalk rapidly builds up, covering their body only for them to transform into a heap of chalk powder.
 
@@ -101,9 +131,16 @@ Possible solutions:
 
 1. Clean the chalkboard.
 2. Give them a different colour of chalk to write on their face with.
+</div>
+<div class="g-col">
+
+</div>
+</div>
 
 ### CRT TV head
 
+<div class="grid-text-pic">
+<div class="g-col">
 __STR__: 12 __DEX__: 14 __CTRL__: 6<br>
 __HP__: 6
 
@@ -119,6 +156,11 @@ Possible solutions:
 
 1. Create a makeshift antenna (metal hanger, paperclips etc) and attach onto the TV.
 2. Percussive maintenance, reduce its STR stat by any amount.
+</div>
+<div class="g-col">
+
+</div>
+</div>
 
 ## The Seventh Guillotined
 

@@ -110,6 +110,8 @@ They are towering tapering plants covered in small sunset flowers beset by raven
 </div>
 </div>
 
+<div class="grid-text-pic">
+<div class="g-col">
 ### Gramophone head
 
 __STR__: 10 __DEX__: 12 __CTRL__: 6<br> 
@@ -131,6 +133,11 @@ Possible solutions:
 Ritual step:
 
 > “The fourth step is to play a heptatonic scale.”
+</div>
+<div class="g-col">
+
+</div>
+</div>
 
 ## (7) Rare Space Garden {.h2centre}
 
@@ -151,6 +158,8 @@ Crown of lashes and murderous actions make them the new king conquerors of this 
 </div>
 </div>
 
+<div class="grid-text-pic">
+<div class="g-col">
 ### Rotary phone head
 
 __STR__: 6 __DEX__: 6 __CTRL__: 6 
@@ -172,6 +181,11 @@ Possible solutions:
 Ritual step:
 
 > “The third step is to lay seven flowers below the bell.”
+</div>
+<div class="g-col">
+
+</div>
+</div>
 
 ## (8) Sakura Cherry Garden {.h2centre}
 
@@ -218,6 +232,8 @@ It wears a waistcoat and shirt over its lithe torso and a typewriter above it.
 </div>
 </div>
 
+<div class="grid-text-pic">
+<div class="g-col">
 ### Typewriter head
 
 **STR**: 8 **DEX**: 10 **CTRL**: 14  <br>
@@ -239,6 +255,11 @@ Possible solutions:
 Ritual step:
 
 > “The fifth step is to recite a heptasylabillic poem.”
+</div>
+<div class="g-col">
+
+</div>
+</div>
 
 ## (10) Witcher’s Wood {.h2centre}
 

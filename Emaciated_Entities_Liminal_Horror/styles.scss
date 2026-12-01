@@ -112,6 +112,13 @@ h2, h3, h4, h5, h6 {
   gap: 10px;
 }
 
+.grid-text-pic {
+  display: grid;
+  /* Stacked (wrapped) by default on narrow screens */
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
 .grid-container-two-equal {
   display: grid;
   /* Stacked (wrapped) by default on narrow screens */
@@ -132,10 +139,13 @@ h2, h3, h4, h5, h6 {
   .grid-container {
     grid-template-columns: 2fr 3fr;
   }
+  .grid-text-pic {
+    grid-template-columns: 3fr 2fr;
+  }
   .grid-container-two-equal {
-    grid-template-columns: 0.325fr 0.325fr;
+    grid-template-columns: 0.5fr 0.5fr;
   }
   .grid-container-three-equal {
-    grid-template-columns: 0.325fr 0.325fr 0.325fr;
+    grid-template-columns: 0.33fr 0.33fr 0.33fr;
   }
 }

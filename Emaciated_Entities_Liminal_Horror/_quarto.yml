@@ -142,7 +142,7 @@ website:
     contents:
     - section: "The Puller of Gilded Strings"
       contents:
-      - href: the_puller_of_gilded_strings\the_puller_of_gilded_strings.qmd
+      - href: the_puller_of_gilded_strings/the_puller_of_gilded_strings.qmd
       - href: the_puller_of_gilded_strings/backgrounds.qmd
   - id: The Toll of Unmeaning
     title: Overview
