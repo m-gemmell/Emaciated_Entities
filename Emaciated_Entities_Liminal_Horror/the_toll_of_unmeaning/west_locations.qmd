@@ -259,7 +259,15 @@ A place of serenity where one can drink without being accosted by their own refl
 ![](images/nyssa_collection.png)
 </div>
 <div class="g-col">
-A collection of red leafed Nyssa trees surround this three way intersection.
+A collection of trees surround this three way equilateral intersection.
+Their drooping branches burdened by red painted leaves as if they hold up the world.
+As you reach the centre the trees awake.
+A cyclone of crimson surrounds you.
+The leaves whisper, murmur, babble then finally squall as they fully encroach into your space.
+
+Your ears pop.
+The wind ceases.
+The leaves gently glide down forming a perfectly circular pitch of red upon the ground.
 
 - When entering the intersection a gale picks up and the leaves envelop the investigators.
 - Afterwards, randomly determine which way the investigators leave.
@@ -274,20 +282,23 @@ A collection of red leafed Nyssa trees surround this three way intersection.
 
 </div>
 <div class="g-col">
-A garden full of life and rocks. In the centre stands an upright log with a golden bell.
+A garden full of life and rocks. 
+One supporting the other in an uneasy alliance.
+In the centre stands a log kept upright by a septet of incongruously garish gnomes.
+Atop the log lays a waiting hand bell of gold and teak.
 
-- As the investigators traverse the rock garden the rocks shift and grind the trees, plants and log down into the earth.
+- As the investigators traverse the rock garden the rocks shift and grind the trees, plants, gnomes, and log down into the earth.
 - The investigators can retreat safely or attempt to grab the bell before it is swallowed by the rocks.
 - Example: To grab the bell make a DEX save
   - Success = Grab **Golden bell**.
   - Failure = suffer d6 damage.
-- If the investigators return to this location it looks like it once did before the destruction and will remain stable, but their will be no bell and it will not sink again.
+- If the investigators return to this location it looks like it once did before the destruction and will remain stable, but their will be no bell or gnomes and it will not sink again.
 </div>
 </div>
 
 ### Golden bell
 
-Ringing the bell lets out a sharp piercing ring that is only heard by other world entities/monsters and the transformed (those with 3 or more fallouts).
+A hand bell of gold and teak. Ringing the bell lets out a sharp piercing ring that is only heard by other world entities/monsters and the transformed (those with 3 or more fallouts).
 Unmoors the things that can hear it from reality (d6 stress, *blast*).
 
 ## (10) Train Station {.h2centre}
@@ -298,10 +309,24 @@ Unmoors the things that can hear it from reality (d6 stress, *blast*).
 
 </div>
 <div class="g-col">
-A small train station for a small steam train. When the foot wide train arrives it spits out steam and screams a whistle of pain.
+A small train station for a small steam train. 
+An open admiral blue train shed is held aloft by a row of metal columns.
+One half covers a grey concrete platform whilst the other a miniature railway.
 
-- Whilst driving the train, the investigator can make it stop at any West location. The train restarts once investigators have jumped off.
+Looking down the tracks your vision extends to infinity.
+You cannot hear the ringing tinnitus of the bell, how long had it been with you?
+The silence of the void fills your mind in its stead.
 
+PAUSE FOR AS LONG AS APPROPRIATE
+
+A screaming whistle.
+It announce the arrival of the train and the return of you and your ringing.
+
+
+- When the foot wide train arrives it spits out steam and screams a whistle of pain. It will stop giving plenty of times for passengers to board.
+- Whilst driving the train, the investigators can make it stop at any West location. The train restarts once investigators have jumped off.
+- A speaker system on the train says inane train things. [Steam whistle head](/the_toll_of_unmeaning/the_guillotined.qmd#steam-whistle-head) can speak with the speakers.
 - Jumping onto the train from other locations is dangerous due to the scalding hot steam surrounding it.
+- It is dangerous to traverse the tracks by foot, those who do are likely to be struck by the train (d10 damage).
 </div>
 </div>

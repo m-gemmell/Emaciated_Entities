@@ -1,0 +1,11 @@
+# Ringers
+
+This page includes various pre-gens that can be run in this scenario.
+They are in expandable boxes so you can share this page with 
+
+Below is a link you can share with your players containing each character in an expandable box so they can write down their information without being spoiled.
+
+
+::: {.yellow icon=false}
+## 
+:::

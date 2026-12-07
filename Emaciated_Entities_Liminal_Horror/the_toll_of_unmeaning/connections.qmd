@@ -13,12 +13,7 @@ Additionally, ask the following questions, allowing a different players to answe
 Optionally, the other investigators can each have one connection with one of the [The Guillotined](/the_toll_of_unmeaning/the_guillotined.qmd), knowing them before their transformation. 
 Don't let the player know what they have become.
 
-Connections can include:
-
-- Related
-- Current or previous relationship
-- Work colleague
-- Fan
+Connections can include: relations, current or previous relationships, work colleague, and/or fan.
 
 ### Almon 
 
