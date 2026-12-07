@@ -1,6 +1,120 @@
-# Toll of unmeaning pregens
+# Toll of unmeaning pre-gens
 
 
-::: {.yellow icon=false}
+::: {.yellow icon=false collapse="true"}
+## Denise
+
+A junior banker living in London.
+
+she/her
+
+**STR**: 10 **DEX**: 9 **CTRL** 11 <br>**HP**: 3
+
+Background: Junior banker
+
+Inventory
+
+- Smartphone
+- Expensive watch
+- Uppers
+- Cigarettes and fancy lighter
+- Selfie stick
+
+Connections
+
+- Cousin of Chris: An anxious analog tech hipster carrying out a PhD in the misinterpretation of historical artifacts.
+- 
+
+
+
+:::
+
+::: {.yellow icon=false collapse="true"}
 ## 
+
+**STR**:  **DEX**:  **CTRL** <br>**HP**: 
+
+Inventory
+
+-
+-
+-
+
+Connections
+
+:::
+
+::: {.yellow icon=false collapse="true"}
+## 
+
+**STR**:  **DEX**:  **CTRL** <br>**HP**: 
+
+Inventory
+
+-
+-
+-
+
+Connections
+
+:::
+
+::: {.yellow icon=false collapse="true"}
+## 
+
+**STR**:  **DEX**:  **CTRL** <br>**HP**: 
+
+Inventory
+
+-
+-
+-
+
+Connections
+
+:::
+
+::: {.yellow icon=false collapse="true"}
+## 
+
+**STR**:  **DEX**:  **CTRL** <br>**HP**: 
+
+Inventory
+
+-
+-
+-
+
+Connections
+
+:::
+
+::: {.yellow icon=false collapse="true"}
+## 
+
+**STR**:  **DEX**:  **CTRL** <br>**HP**: 
+
+Inventory
+
+-
+-
+-
+
+Connections
+
+:::
+
+::: {.yellow icon=false collapse="true"}
+## 
+
+**STR**:  **DEX**:  **CTRL** <br>**HP**: 
+
+Inventory
+
+-
+-
+-
+
+Connections
+
 :::
