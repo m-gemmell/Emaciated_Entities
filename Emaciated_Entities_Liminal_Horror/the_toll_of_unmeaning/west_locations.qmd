@@ -70,9 +70,7 @@ Ritual step:
 A curling boardwalk over a dreaded bog. 
 From below the creaking wood comes the whispers of dead loved ones speaking in undecipherable noises.
 
-- When traversing each investigators must make a CTRL save.
-  - Success: Traverse the boardwalk and they may teleport to any revealed within the gardens or move through normally.
-  - Failure: As above but also suffer d4 stress.
+- An investigator can ask a question of a dead loved one. The investigator suffers 1d4 stress and the dead loved one answers to the best of their ability and knowledge.
 </div>
 </div>
 
@@ -85,7 +83,7 @@ From below the creaking wood comes the whispers of dead loved ones speaking in u
 <div class="g-col">
 The Bog Gardens are obscured in a steamy mist accompanied by an echoing whistle.
 The warm humidity allows [Tropical pitcher plants](https://en.wikipedia.org/wiki/Nepenthes) to grow.
-Their elongated mouths overflow with water and bugs that constantly drip onto the drenched ground below them.
+Their elongated mouths overflowing with water and bugs that constantly drip onto the drenched ground below them.
 
 - Steam/humidity produced by [Steam Whistle Head]((/the_toll_of_unmeaning/the_guillotined.qmd)).
   - They are difficult to find as their whistle echoes in the mist and the poor visibility makes navigating the bog dangerous.
@@ -133,7 +131,7 @@ Ritual step:
 </div>
 <div class="g-col">
 Amongst the trees and foliage stands out the Domesday yew. 
-Once a gnarled and hollow tree now it stands as a massive yew treant.
+Once a gnarled and hollow tree, it now stands as a massive yew treant.
 
 - The treant will talk and try to persuade people to come closer.
 - It is rooted in place but grabs anything moving within its reach, raising it to its mouth to eat.
@@ -173,11 +171,12 @@ When touching/hitting a target with the club the wielder learns the name of the 
 </div>
 <div class="g-col">
 Static washes over the area as a flickering light reveals a pond bordered by mangroves.
-Shadows of dragonflies play across the twisted interconnected trees, hunting moths attracted to the glow of a CRT TV that was once a head.
+Shadows of dragonflies play across the twisted interconnected trees.
+They hunt moths attracted to the glow of a CRT TV that was once a head.
 The television topped individual sways their hands as if orchestrating the performance before them.
 
 - The light and static come from [CRT TV Head](/the_toll_of_unmeaning/the_guillotined.qmd#crt-tv-head).
-  - The moths and dragonflies dance to her music and light keeping her placated.
+  - The moths and dragonflies dance to her light and music, keeping her placated.
   - She will want the attention and adoration of anyone she sees.
 - [Mangroves](https://en.wikipedia.org/wiki/Mangrove)
   - Trees that live in brackish water. Their tough roots rise out of the soil and water as if many trees bend and conjoin into one.
@@ -194,7 +193,7 @@ __HP__: 6
 TV glow (d6, *targets DEX*)
 
 - Once a woman called [Julie](/the_toll_of_unmeaning/connections.qmd#julie).
-- Once a fitness and dance instructor they are now weighed down with the head of a heavy CRT TV. 
+- A fitness and dance instructor now weighed down with the head of a heavy CRT TV. 
 - Pure static is a poor substitute for the music of their soul.
 - Loves being the centre of attention, good boys and girls sit and watch TV.
 -   __Special ability__: Post deciphered the TV will gain reception and flick rapidly through channels across the world, it will look for a reflection to watch its own face.
@@ -221,7 +220,7 @@ Ritual step:
 
 </div>
 <div class="g-col">
-Weeping willows reflect off the still surface of the pond. The long dangling branches sway in in the absence wind.
+Weeping willows reflect off the still surface of the pond. Long dangling branches sway in the absence wind.
 
 - The branches of the trees sink into the water reaching to all its edges.
 - The **Weeping willow branches** attempt to grab anyone who approaches the pond and drag them into the water.
@@ -235,7 +234,7 @@ Weeping willows reflect off the still surface of the pond. The long dangling bra
 
 Drag (d6, *targets DEX*)
 
-- **Submerge & drown**: When the target is dealt damage directly to their DEX score they must make a DEX Save. Upon failure, the target is dragged and submerged under the water. If submerged the target drowns and dies upon failure when they fail their DEX Save due to this ability or if they reach 0 DEX.
+- **Submerge & drown**: When the target is dealt damage directly to their DEX score they must make a DEX Save. Upon failure, the target is dragged and submerged under the water. If already submerged the target drowns and dies upon failure of their DEX Save.
 
 ## (7) Mirror Ponds {.h2centre}
 
@@ -244,7 +243,9 @@ Drag (d6, *targets DEX*)
 ![](images/mirror_ponds.png)
 </div>
 <div class="g-col">
-2 identical ponds lie at the end of a stream.
+Two pond lay side by side, mirror images of the other yet ever connected by a small channel . 
+Their placid surfaces reflect the view of its linked neighbour.
+A place of serenity where one can drink without being accosted by their own reflection.
 
 - Each pond reflects the image the other pond should.
 - If [Rotary Phone Head](/the_toll_of_unmeaning/the_guillotined.qmd#rotary-phone-head) is still on the loose he will be easily spotted lurking in the trees through these reflections.
@@ -278,11 +279,16 @@ A garden full of life and rocks. In the centre stands an upright log with a gold
 - As the investigators traverse the rock garden the rocks shift and grind the trees, plants and log down into the earth.
 - The investigators can retreat safely or attempt to grab the bell before it is swallowed by the rocks.
 - Example: To grab the bell make a DEX save
-  - Success = Grab Golden bell (deals d6 stress to otherworld entities/monsters and the transformed, those with 3 or more fallouts)
+  - Success = Grab **Golden bell**.
   - Failure = suffer d6 damage.
-- If the investigators return to this location it looks like it once did before the destruction and will remain stable, but their will be no bell.
+- If the investigators return to this location it looks like it once did before the destruction and will remain stable, but their will be no bell and it will not sink again.
 </div>
 </div>
+
+### Golden bell
+
+Ringing the bell lets out a sharp piercing ring that is only heard by other world entities/monsters and the transformed (those with 3 or more fallouts).
+Unmoors the things that can hear it from reality (d6 stress, *blast*).
 
 ## (10) Train Station {.h2centre}
 
