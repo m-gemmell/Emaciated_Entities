@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -12,10 +12,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -36,14 +39,15 @@ ul.task-list li input[type="checkbox"] {
 <link href=".//images/ee_favicon.png" rel="icon" type="image/png">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-981eee8c1327815da6f82f3279fd84cc.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-f0acb1c1fce28428041a9274c3c29858.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -88,19 +92,18 @@ div.callout-yellow.callout-style-default .callout-icon::before, div.callout-yell
 <link rel="stylesheet" href="include/webex.css">
 </head>
 
-<body class="nav-fixed quarto-light">
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
     <span class="navbar-title">Emaciated Entities</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -163,6 +166,7 @@ div.callout-yellow.callout-style-default .callout-icon::before, div.callout-yell
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -171,7 +175,7 @@ div.callout-yellow.callout-style-default .callout-icon::before, div.callout-yell
 <!-- sidebar -->
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
     <h2 id="toc-title">On this page</h2>
    
   <ul>
@@ -180,7 +184,7 @@ div.callout-yellow.callout-style-default .callout-icon::before, div.callout-yell
 </nav>
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"></header>
+<main class="content" id="quarto-document-content" tabindex="-1"><header id="title-block-header" class="quarto-title-block"></header>
 
 
 
@@ -193,16 +197,29 @@ div.callout-yellow.callout-style-default .callout-icon::before, div.callout-yell
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Yellow</span>Denise
+<span class="screen-reader-only">Yellow</span>Denise (she/her)
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
 <div id="callout-1" class="callout-1-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>she/her</p>
+<section id="description" class="level3">
+<h3 class="anchored" data-anchor-id="description">Description</h3>
+<p>A 24 years young <strong>junior banker</strong> living in London.</p>
+<p><strong>Party banker:</strong> Once extremely smart in her banking skirt suit she’s instead ready to let loose. Rolled up skirt and sleeves proudly show off currency tribal tattoos. An unbuttoned shirt reveals a tight tank top matching a toned muscular body.</p>
+<p><strong>Supportive yet self-deprecating:</strong> She is a tolerant person, always taking people as they are and seeing the best in them. In contrast she always sees the worst in herself, always striving to improve.</p>
+</section>
+<section id="connections" class="level3">
+<h3 class="anchored" data-anchor-id="connections">Connections</h3>
+<p>Cousin of <strong>Chris</strong>: An anxious analog tech hipster carrying out a PhD in the misinterpretation of historical artifacts at the University of Southampton. You were both quite close growing up but both your lives are busy now. You were both able to see each other recently and play some pool as you are in Southampton for a work trip.</p>
+<p>Uni friend with <strong>Georgina</strong>: A train spotting enthusiast she finds it hard to focus on other things. You went to the University of Edinburgh together and both joined the trainspotting society. She loved the trains, you loved the drinking afterwards.</p>
+</section>
+<section id="stats" class="level3">
+<h3 class="anchored" data-anchor-id="stats">Stats</h3>
 <p><strong>STR</strong>: 10 <strong>DEX</strong>: 9 <strong>CTRL</strong> 11 <br><strong>HP</strong>: 3</p>
-<p>Background: Junior banker</p>
-<p>Inventory</p>
+</section>
+<section id="inventory" class="level3">
+<h3 class="anchored" data-anchor-id="inventory">Inventory</h3>
 <ul>
 <li>Smartphone</li>
 <li>Expensive watch</li>
@@ -210,11 +227,7 @@ div.callout-yellow.callout-style-default .callout-icon::before, div.callout-yell
 <li>Cigarettes and fancy lighter</li>
 <li>Selfie stick</li>
 </ul>
-<p>Connections</p>
-<ul>
-<li>Cousin of Chris: An anxious analog tech hipster carrying out a PhD in the misinterpretation of historical artifacts.</li>
-<li></li>
-</ul>
+</section>
 </div>
 </div>
 </div>
@@ -224,20 +237,37 @@ div.callout-yellow.callout-style-default .callout-icon::before, div.callout-yell
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Yellow
+<span class="screen-reader-only">Yellow</span>Holger (he/him)
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
 <div id="callout-2" class="callout-2-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p><strong>STR</strong>: <strong>DEX</strong>: <strong>CTRL</strong> <br><strong>HP</strong>:</p>
-<p>Inventory</p>
+<section id="description-1" class="level3">
+<h3 class="anchored" data-anchor-id="description-1">Description</h3>
+<p>A 43 year old Danish <strong>snooker commentator</strong>.</p>
+<p><strong>Denim Dane:</strong> A tall nondescript clean shaven man with a full head of brunette hair. He wears a black denim trench coat over a tan jumper over a white shirt. His sole piece of flair is a large strawberry pin.</p>
+<p><strong>Jolly but isolated:</strong> He is an incredibly chatty and joyous person. Yet he feels so alone in the UK, having arrived with his family from Denmark who have all returned home.</p>
+</section>
+<section id="connections-1" class="level3">
+<h3 class="anchored" data-anchor-id="connections-1">Connections</h3>
+<p>Colleague with <strong>Georgina</strong>: A train spotting enthusiast she finds it hard to focus on other things. She recently started working as an assistant behind the scenes in snooker events. You share a bond of being “foreigners” to England.</p>
+<p>Fan of <strong>Emile</strong>: A famous folk musician known for his brilliance. You love his music and have seen him live multiple times.</p>
+</section>
+<section id="stats-1" class="level3">
+<h3 class="anchored" data-anchor-id="stats-1">Stats</h3>
+<p><strong>STR</strong>: 15 <strong>DEX</strong>: 15 <strong>CTRL</strong> 10 <br><strong>HP</strong>: 2</p>
+</section>
+<section id="inventory-1" class="level3">
+<h3 class="anchored" data-anchor-id="inventory-1">Inventory</h3>
 <ul>
-<li></li>
-<li></li>
-<li></li>
+<li>Smartphone</li>
+<li>Snooker cue (d6)</li>
+<li>Snooker chalk cube</li>
+<li>Extra string mints</li>
+<li>Packet of biscuits</li>
 </ul>
-<p>Connections</p>
+</section>
 </div>
 </div>
 </div>
@@ -247,20 +277,39 @@ Yellow
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Yellow
+<span class="screen-reader-only">Yellow</span>Jude (he/him)
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
 <div id="callout-3" class="callout-3-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p><strong>STR</strong>: <strong>DEX</strong>: <strong>CTRL</strong> <br><strong>HP</strong>:</p>
-<p>Inventory</p>
+<section id="description-2" class="level3">
+<h3 class="anchored" data-anchor-id="description-2">Description</h3>
+<p>A 60 year old <strong>Local takeaway staff</strong>, i.e.&nbsp;owner of a family run chippy. Based in Lyndhurst, the New Forest, its called The King’s chippy (once The Queen’s chippy).</p>
+<p><strong>Royalist cook:</strong> Who’s red, white, and blue, and covered in grease stains? Jude. With matching striped apron and suspenders you may think he just likes the colours if not for his abundance of union jack paper forage hats.</p>
+<p><strong>Reliable yet stubborn:</strong> He strives to be a boon to those that have earned his loyalty. He fails to realise that some should lose it.</p>
+</section>
+<section id="connections-2" class="level3">
+<h3 class="anchored" data-anchor-id="connections-2">Connections</h3>
 <ul>
-<li></li>
-<li></li>
-<li></li>
+<li>Uncle of <strong>Issy</strong>: An young Irish lass who can’t hold down a job. You hired Issy for a while but she was a waste of space.</li>
+<li><strong>Jamie</strong>is a patron: A professor of history at The University of Southampton, she studies bells. She comes in every Friday to treat her family with a chippy. You and her kids are friends at school.</li>
 </ul>
-<p>Connections</p>
+</section>
+<section id="stats-2" class="level3">
+<h3 class="anchored" data-anchor-id="stats-2">Stats</h3>
+<p><strong>STR</strong>: 10 <strong>DEX</strong>: 9 <strong>CTRL</strong> 9 <br><strong>HP</strong>: 2</p>
+</section>
+<section id="inventory-2" class="level3">
+<h3 class="anchored" data-anchor-id="inventory-2">Inventory</h3>
+<ul>
+<li>Smartphone</li>
+<li>Kitchen knife (d6)</li>
+<li>Bottle of cooking oil</li>
+<li>Pies</li>
+<li>Apron</li>
+</ul>
+</section>
 </div>
 </div>
 </div>
@@ -270,20 +319,39 @@ Yellow
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Yellow
+<span class="screen-reader-only">Yellow</span>Max (they/them)
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
 <div id="callout-4" class="callout-4-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p><strong>STR</strong>: <strong>DEX</strong>: <strong>CTRL</strong> <br><strong>HP</strong>:</p>
-<p>Inventory</p>
+<section id="description-3" class="level3">
+<h3 class="anchored" data-anchor-id="description-3">Description</h3>
+<p>A 32 year old non-binary human in the <strong>army reserve</strong>.</p>
+<p><strong>Non-binary commando:</strong> They are the model of the perfect soldier with no sense of singular identity. Cap, combat trousers, combat shirt, and a flak vest all in a dark forest camo. The only non camo clothing being a pair of gleaming black boots.</p>
+<p><strong>Disciplined but enthralled:</strong> Excelled as a private due to their obsessions of fitness, health, and cleanliness. Failed as a sergeant because they tried to do everything themselves.</p>
+</section>
+<section id="connections-3" class="level3">
+<h3 class="anchored" data-anchor-id="connections-3">Connections</h3>
 <ul>
-<li></li>
-<li></li>
-<li></li>
+<li>Grandchild of <strong>Almon</strong>: An old american pensioner. Max always looked up to them and their service when growing up. They never understood why Almon never liked talking about Vietnam.</li>
+<li>Trained with <strong>Emile</strong>: A famous folk musician known for his brilliance. Max trained with him as an army recruit. Though Max still likes Emile they don’t like his anti-war sentiments he puts in his songs.</li>
 </ul>
-<p>Connections</p>
+</section>
+<section id="stats-3" class="level3">
+<h3 class="anchored" data-anchor-id="stats-3">Stats</h3>
+<p><strong>STR</strong>: 18 <strong>DEX</strong>: 8 <strong>CTRL</strong> 11 <br><strong>HP</strong>: 6</p>
+</section>
+<section id="inventory-3" class="level3">
+<h3 class="anchored" data-anchor-id="inventory-3">Inventory</h3>
+<ul>
+<li>Smartphone</li>
+<li>Combat vest (1 armor)</li>
+<li>Combat knife (d6)</li>
+<li>Camo paint</li>
+<li>Night vision monocular</li>
+</ul>
+</section>
 </div>
 </div>
 </div>
@@ -293,20 +361,30 @@ Yellow
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Yellow
+<span class="screen-reader-only">Yellow</span>Shweta (she/her)
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
 <div id="callout-5" class="callout-5-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p><strong>STR</strong>: <strong>DEX</strong>: <strong>CTRL</strong> <br><strong>HP</strong>:</p>
+<p><strong>STR</strong>: 13 <strong>DEX</strong>: 9 <strong>CTRL</strong> 13 <br><strong>HP</strong>: 2</p>
+<p>Background: Estate agent</p>
 <p>Inventory</p>
 <ul>
-<li></li>
-<li></li>
-<li></li>
+<li>Smartphone</li>
+<li>Lockpick kit</li>
+<li>Torch</li>
+<li>Pictures of happy families at new homes</li>
+<li>Pepper spray</li>
 </ul>
-<p>Connections</p>
+<section id="connections-4" class="level3">
+<h3 class="anchored" data-anchor-id="connections-4">Connections</h3>
+<ul>
+<li>Issy</li>
+<li>Chris</li>
+</ul>
+<p>Physique: Muscular | Face: Memorable | Speech: Gravelly Virtue: Honourable | Flaw: Vengeful | Misfortune: Addicted</p>
+</section>
 </div>
 </div>
 </div>
@@ -316,20 +394,30 @@ Yellow
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Yellow
+<span class="screen-reader-only">Yellow</span>Virgil (he/him)
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
 <div id="callout-6" class="callout-6-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p><strong>STR</strong>: <strong>DEX</strong>: <strong>CTRL</strong> <br><strong>HP</strong>:</p>
+<p><strong>STR</strong>: 3 <strong>DEX</strong>: 15 <strong>CTRL</strong> 10 <br><strong>HP</strong>: 6</p>
+<p>Background: Post person</p>
 <p>Inventory</p>
 <ul>
-<li></li>
-<li></li>
-<li></li>
+<li>Smartphone</li>
+<li>Large messenger bag</li>
+<li>Duct tape</li>
+<li>Dog bite proof jacket (1 armor)</li>
+<li>Fitness tracker</li>
 </ul>
-<p>Connections</p>
+<section id="connections-5" class="level3">
+<h3 class="anchored" data-anchor-id="connections-5">Connections</h3>
+<ul>
+<li>Julie</li>
+<li>Jamie</li>
+</ul>
+<p>Physique: Athletic | Face: Broken | Speech: Cryptic Virtue: Tolerant | Flaw: Nervous | Misfortune: Precise</p>
+</section>
 </div>
 </div>
 </div>
@@ -339,20 +427,30 @@ Yellow
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Yellow
+<span class="screen-reader-only">Yellow</span>Zoe (she/her)
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
 <div id="callout-7" class="callout-7-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p><strong>STR</strong>: <strong>DEX</strong>: <strong>CTRL</strong> <br><strong>HP</strong>:</p>
+<p><strong>STR</strong>: 10 <strong>DEX</strong>: 12 <strong>CTRL</strong> 15 <br><strong>HP</strong>: 1</p>
+<p>Background: Gardener</p>
 <p>Inventory</p>
 <ul>
-<li></li>
-<li></li>
-<li></li>
+<li>Smartphone</li>
+<li>Tough overalls</li>
+<li>Secateurs</li>
+<li>Trowel</li>
+<li>Gardening gloves</li>
 </ul>
-<p>Connections</p>
+<section id="connections-6" class="level3">
+<h3 class="anchored" data-anchor-id="connections-6">Connections</h3>
+<ul>
+<li>Julie:</li>
+<li>Almon:</li>
+</ul>
+<p>Physique: Small | Face: Chiselled | Speech: Cryptic Virtue: Tolerant | Flaw: Greedy | Misfortune: Exiled</p>
+</section>
 </div>
 </div>
 </div>
@@ -851,7 +949,8 @@ window.onload = function() {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -860,8 +959,69 @@ window.onload = function() {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -875,6 +1035,7 @@ window.onload = function() {
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -1037,44 +1198,54 @@ window.onload = function() {
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -1173,6 +1344,9 @@ window.onload = function() {
     }
   });
   </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
 </div> <!-- /content -->
 <footer class="footer">
   <div class="nav-footer">
@@ -1180,7 +1354,7 @@ window.onload = function() {
       &nbsp;
     </div>   
     <div class="nav-footer-center">
-<p><a href="https://liminalhorrorrpg.com/3pp/"><img src=".\images/Compatible with Liminal Horror 3 yellow.png" alt="LH" height="60"></a></p>
+<p><a href="https://liminalhorrorrpg.com/3pp/"><img src="./images/Compatible with Liminal Horror 3 yellow.png" alt="LH" height="60"></a></p>
 </div>
     <div class="nav-footer-right">
       &nbsp;
