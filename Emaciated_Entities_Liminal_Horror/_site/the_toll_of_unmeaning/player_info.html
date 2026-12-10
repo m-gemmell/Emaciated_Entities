@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>toll_pregens – Emaciated Entities</title>
+<title>player_info – Emaciated Entities</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -29,25 +29,26 @@ ul.task-list li input[type="checkbox"] {
 </style>
 
 
-<script src="site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="site_libs/quarto-nav/headroom.min.js"></script>
-<script src="site_libs/clipboard/clipboard.min.js"></script>
-<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
-<script src="site_libs/quarto-search/fuse.min.js"></script>
-<script src="site_libs/quarto-search/quarto-search.js"></script>
-<meta name="quarto:offset" content="./">
-<link href=".//images/ee_favicon.png" rel="icon" type="image/png">
-<script src="site_libs/quarto-html/quarto.js" type="module"></script>
-<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
-<script src="site_libs/quarto-html/popper.min.js"></script>
-<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="site_libs/quarto-html/anchor.min.js"></script>
-<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" id="quarto-text-highlighting-styles">
-<script src="site_libs/bootstrap/bootstrap.min.js"></script>
-<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-f0acb1c1fce28428041a9274c3c29858.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="..//images/ee_favicon.png" rel="icon" type="image/png">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-f0acb1c1fce28428041a9274c3c29858.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/quarto-contrib/fontawesome-7-free-7.2.0/fontawesome.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -86,10 +87,24 @@ div.callout-yellow .callout-toggle::before {  background-image: url('data:image/
 div.callout-yellow.callout-style-default .callout-icon::before, div.callout-yellow.callout-titled .callout-icon::before {
   background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23fff740" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
+div.callout-pink-exclamation.callout {
+  border-left-color: #ff65a3;
+}
+div.callout-pink-exclamation.callout-style-default .callout-header {
+  background-color: rgba(255, 101, 163, 0.13);
+}
+div.callout-pink-exclamation .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-pink-exclamation.callout-style-default .callout-icon::before, div.callout-pink-exclamation.callout-titled .callout-icon::before {
+  font-family: 'Font Awesome 7 Free';
+  font-weight: 900;
+  font-style: normal;
+  content: '\21' !important;
+  background-image: none;
+}
 </style>
 
 
-<link rel="stylesheet" href="include/webex.css">
+<link rel="stylesheet" href="../include/webex.css">
 </head>
 
 <body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
@@ -99,7 +114,7 @@ div.callout-yellow.callout-style-default .callout-icon::before, div.callout-yell
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
-    <a class="navbar-brand" href="./index.html">
+    <a class="navbar-brand" href="../index.html">
     <span class="navbar-title">Emaciated Entities</span>
     </a>
   </div>
@@ -109,35 +124,35 @@ div.callout-yellow.callout-style-default .callout-icon::before, div.callout-yell
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
-    <a class="nav-link" href="./index.html"> 
+    <a class="nav-link" href="../index.html"> 
 <span class="menu-text">Overview</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./sticky_crawl/sticky_crawl.html"> 
+    <a class="nav-link" href="../sticky_crawl/sticky_crawl.html"> 
 <span class="menu-text">Sticky Crawl</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./the_lighter_of_kindling/the_lighter_of_kindling.html"> 
+    <a class="nav-link" href="../the_lighter_of_kindling/the_lighter_of_kindling.html"> 
 <span class="menu-text">Lighter of Kindling</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./the_biter_of_hands/the_biter_of_hands.html"> 
+    <a class="nav-link" href="../the_biter_of_hands/the_biter_of_hands.html"> 
 <span class="menu-text">Biter of Hands</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./the_eyes_of_the_painted/the_eyes_of_the_painted.html"> 
+    <a class="nav-link" href="../the_eyes_of_the_painted/the_eyes_of_the_painted.html"> 
 <span class="menu-text">Eyes of the Painted</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./the_taker_of_thoughts/the_taker_of_thoughts.html"> 
+    <a class="nav-link" href="../the_taker_of_thoughts/the_taker_of_thoughts.html"> 
 <span class="menu-text">Taker of Thoughts</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./the_puller_of_gilded_strings/the_puller_of_gilded_strings.html"> 
+    <a class="nav-link" href="../the_puller_of_gilded_strings/the_puller_of_gilded_strings.html"> 
 <span class="menu-text">Puller of Gilded Strings</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./the_toll_of_unmeaning/the_toll_of_unmeaning.html"> 
+    <a class="nav-link" href="../the_toll_of_unmeaning/the_toll_of_unmeaning.html"> 
 <span class="menu-text">Toll of Unmeaning</span></a>
   </li>  
 </ul>
@@ -179,7 +194,11 @@ div.callout-yellow.callout-style-default .callout-icon::before, div.callout-yell
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#toll-of-unmeaning-pre-gens" id="toc-toll-of-unmeaning-pre-gens" class="nav-link active" data-scroll-target="#toll-of-unmeaning-pre-gens">Toll of unmeaning pre-gens</a></li>
+  <li><a href="#toll-of-unmeaning-player-info" id="toc-toll-of-unmeaning-player-info" class="nav-link active" data-scroll-target="#toll-of-unmeaning-player-info">Toll of unmeaning player info</a>
+  <ul class="collapse">
+  <li><a href="#pre-gens" id="toc-pre-gens" class="nav-link" data-scroll-target="#pre-gens">Pre-gens</a></li>
+  <li><a href="#fallouts" id="toc-fallouts" class="nav-link" data-scroll-target="#fallouts">Fallouts</a></li>
+  </ul></li>
   </ul>
 </nav>
     </div>
@@ -189,10 +208,32 @@ div.callout-yellow.callout-style-default .callout-icon::before, div.callout-yell
 
 
 
-<section id="toll-of-unmeaning-pre-gens" class="level1">
-<h1>Toll of unmeaning pre-gens</h1>
+<section id="toll-of-unmeaning-player-info" class="level1">
+<h1>Toll of unmeaning player info</h1>
+<p>This page includes collapsed expandable boxes for pre-gens and fallouts of the “Why does the bell toll?” scenario.</p>
+<div class="callout callout-style-default callout-pink-exclamation no-icon callout-titled">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="true" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Pink-exclamation</span>No peeking!
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-1" class="callout-1-contents callout-collapse collapse show">
+<div class="callout-body-container callout-body">
+<p>Players! Don’t look in the collapsible boxes. Your facilitator will tell you which ones you can look in and when.</p>
+</div>
+</div>
+</div>
+<section id="pre-gens" class="level2">
+<h2 class="anchored" data-anchor-id="pre-gens">Pre-gens</h2>
+<p>Each pregen has a NPC connection. Below the pregens beside each other (with a - between them) have one shared connection. This is the same as the order of the collapsible boxes further below.</p>
+<p>Denise - Shweta - Jude - Virgil - Zoe - Max - Holger - Denise</p>
+<p>To ensure all players have at least one shared connection have them take turns choosing an investigator based on name alone. The first player can choose any investigator. Subsequent players can only choose an investigator who directly neighbours an investigator already chosen.</p>
 <div class="callout callout-style-default callout-yellow no-icon callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -201,7 +242,7 @@ div.callout-yellow.callout-style-default .callout-icon::before, div.callout-yell
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-1" class="callout-1-contents callout-collapse collapse">
+<div id="callout-2" class="callout-2-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <section id="description" class="level3">
 <h3 class="anchored" data-anchor-id="description">Description</h3>
@@ -232,47 +273,47 @@ div.callout-yellow.callout-style-default .callout-icon::before, div.callout-yell
 </div>
 </div>
 <div class="callout callout-style-default callout-yellow no-icon callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Yellow</span>Holger (he/him)
+<span class="screen-reader-only">Yellow</span>Shweta (she/her)
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-2" class="callout-2-contents callout-collapse collapse">
+<div id="callout-3" class="callout-3-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <section id="description-1" class="level3">
 <h3 class="anchored" data-anchor-id="description-1">Description</h3>
-<p>A 43 year old Danish <strong>snooker commentator</strong>.</p>
-<p><strong>Denim Dane:</strong> A tall nondescript clean shaven man with a full head of brunette hair. He wears a black denim trench coat over a tan jumper over a white shirt. His sole piece of flair is a large strawberry pin.</p>
-<p><strong>Jolly but isolated:</strong> He is an incredibly chatty and joyous person. Yet he feels so alone in the UK, having arrived with his family from Denmark who have all returned home.</p>
+<p>A 39 year old <strong>estate agent</strong>.</p>
+<p><strong>Bollywood hiker:</strong> A natural indian beauty with flowing red-tinged black hair. Wearing a long puffer jacket and leggings covered in colourful patterns, she’s ready to climb a mountain. That, or dance to “Naatu Naatu” with some equally magnificent people.</p>
+<p><strong>Passionate yet melancholic:</strong> She truly believes in helping others in any way she can, ecstatic to see her work bring family and homes together. However, she has had to start from scratch in Southampton, separated from her family and home.</p>
 </section>
 <section id="connections-1" class="level3">
 <h3 class="anchored" data-anchor-id="connections-1">Connections</h3>
-<p>Colleague with <strong>Georgina</strong>: A train spotting enthusiast she finds it hard to focus on other things. She recently started working as an assistant behind the scenes in snooker events. You share a bond of being “foreigners” to England.</p>
-<p>Fan of <strong>Emile</strong>: A famous folk musician known for his brilliance. You love his music and have seen him live multiple times.</p>
+<p>Sister in-law of <strong>Issy</strong>: She’s your brother’s Irish wife’s sister. Your mother badgered you to get her a job at your letting agency in Wolverhampton since you were assistant manager. It ended so poorly you decided to leave Wolverhampton completely.</p>
+<p>Ex of <strong>Chris</strong>: An anxious analog tech hipster carrying out a PhD. You moved to Southampton recently for a job at Loadsbys. You were both part of the same friend group generally getting together to watch various VHS films. You both dated for a wonderful year before silently separating due to both your workloads increasing.</p>
 </section>
 <section id="stats-1" class="level3">
 <h3 class="anchored" data-anchor-id="stats-1">Stats</h3>
-<p><strong>STR</strong>: 15 <strong>DEX</strong>: 15 <strong>CTRL</strong> 10 <br><strong>HP</strong>: 2</p>
+<p><strong>STR</strong>: 13 <strong>DEX</strong>: 9 <strong>CTRL</strong> 13 <br><strong>HP</strong>: 2</p>
 </section>
 <section id="inventory-1" class="level3">
 <h3 class="anchored" data-anchor-id="inventory-1">Inventory</h3>
 <ul>
 <li>Smartphone</li>
-<li>Snooker cue (d6)</li>
-<li>Snooker chalk cube</li>
-<li>Extra string mints</li>
-<li>Packet of biscuits</li>
+<li>Lockpick kit</li>
+<li>Torch</li>
+<li>Pictures of happy families at new homes</li>
+<li>Pepper spray</li>
 </ul>
 </section>
 </div>
 </div>
 </div>
 <div class="callout callout-style-default callout-yellow no-icon callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -281,7 +322,7 @@ div.callout-yellow.callout-style-default .callout-icon::before, div.callout-yell
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-3" class="callout-3-contents callout-collapse collapse">
+<div id="callout-4" class="callout-4-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <section id="description-2" class="level3">
 <h3 class="anchored" data-anchor-id="description-2">Description</h3>
@@ -291,10 +332,8 @@ div.callout-yellow.callout-style-default .callout-icon::before, div.callout-yell
 </section>
 <section id="connections-2" class="level3">
 <h3 class="anchored" data-anchor-id="connections-2">Connections</h3>
-<ul>
-<li>Uncle of <strong>Issy</strong>: An young Irish lass who can’t hold down a job. You hired Issy for a while but she was a waste of space.</li>
-<li><strong>Jamie</strong>is a patron: A professor of history at The University of Southampton, she studies bells. She comes in every Friday to treat her family with a chippy. You and her kids are friends at school.</li>
-</ul>
+<p>Uncle of <strong>Issy</strong>: A young Irish lass who can’t hold down a job. You hired Issy for a while but she was a waste of space.</p>
+<p><strong>Jamie</strong> is a patron: A professor of history at The University of Southampton, she studies bells. She comes in every Friday to treat her family with a chippy. You and her kids are friends at school.</p>
 </section>
 <section id="stats-2" class="level3">
 <h3 class="anchored" data-anchor-id="stats-2">Stats</h3>
@@ -314,7 +353,85 @@ div.callout-yellow.callout-style-default .callout-icon::before, div.callout-yell
 </div>
 </div>
 <div class="callout callout-style-default callout-yellow no-icon callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Yellow</span>Virgil (he/him)
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-5" class="callout-5-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<section id="description-3" class="level3">
+<h3 class="anchored" data-anchor-id="description-3">Description</h3>
+<p>A 78 year old <strong>ex-postperson</strong>.</p>
+<p><strong>Military postman:</strong> The spitting image of a world war I temporary gentleman. Outfitted with dress cap and tunic uniform jacket adorned with metal pins and secured with sturdy leather belts. The illusion is ripped asunder with the inclusion of a worn Royal mail postman’s bag.</p>
+<p><strong>Alert but uneasy:</strong> He keeps active and sociable in retirement with war re-enactment. Unfortunately after a bad dog attack he was forced to retire early, 15 years on and it still haunts his mind and ankle.</p>
+</section>
+<section id="connections-3" class="level3">
+<h3 class="anchored" data-anchor-id="connections-3">Connections</h3>
+<p>Grandfather of <strong>Julie</strong>: She’s an influencer, whatever that means. She’s shown some of the younger re-enactors some tips and tricks to promote your group. You are proud of her, she works hard and loves what she does.</p>
+<p>Fan of <strong>Jamie’s</strong>: A professor of history at The University of Southampton. You’ve read a bunch of history books and very much enjoy Jamie’s. Though not the most engaging you appreciate them for being incredibly well researched and truthful.</p>
+</section>
+<section id="stats-3" class="level3">
+<h3 class="anchored" data-anchor-id="stats-3">Stats</h3>
+<p><strong>STR</strong>: 3 <strong>DEX</strong>: 15 <strong>CTRL</strong> 10 <br><strong>HP</strong>: 6</p>
+</section>
+<section id="inventory-3" class="level3">
+<h3 class="anchored" data-anchor-id="inventory-3">Inventory</h3>
+<ul>
+<li>Smartphone</li>
+<li>Large messenger bag</li>
+<li>Duct tape</li>
+<li>Dog bite proof jacket (1 armor)</li>
+<li>Fitness tracker</li>
+</ul>
+</section>
+</div>
+</div>
+</div>
+<div class="callout callout-style-default callout-yellow no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Yellow</span>Zoe (she/her)
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-6" class="callout-6-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<section id="description-4" class="level3">
+<h3 class="anchored" data-anchor-id="description-4">Description</h3>
+<p>A 25 year old gardener at Oxbury Gardens.</p>
+<p><strong>Activist gardener</strong>: Grass and mud stained overalls overgrown with pins and badges make her look like a flowering tree. These “blooms” contain all the colours of the rainbow with many having an orange to white to purple colouration (lesbian flag).</p>
+<p><strong>Fostering yet ruthless</strong>: A green thumb through and through she relishes in seeing her plants grow and thrive. But creation needs destruction and she takes equal pleasure in ripping out the weeds and the weak.</p>
+</section>
+<section id="connections-4" class="level3">
+<h3 class="anchored" data-anchor-id="connections-4">Connections</h3>
+<p>Girlfriend of <strong>Julie</strong>: An influencer fitness instructor known for using lively folktronic music in her videos. She’s an amazing, caring, and beautiful girlfriend. Pity you have to keep it on the down low to not upset her followers.</p>
+<p>Friend of <strong>Almon</strong>: A war veteran of Vietnam. He frequently came to the Rare space garden for dementia with his wife Cherry but has been coming by himself recently.</p>
+</section>
+<section id="stats-4" class="level3">
+<h3 class="anchored" data-anchor-id="stats-4">Stats</h3>
+<p><strong>STR</strong>: 10 <strong>DEX</strong>: 12 <strong>CTRL</strong> 15 <br><strong>HP</strong>: 1</p>
+<p>Inventory</p>
+<ul>
+<li>Smartphone</li>
+<li>Tough overalls</li>
+<li>Secateurs</li>
+<li>Trowel</li>
+<li>Gardening gloves</li>
+</ul>
+</section>
+</div>
+</div>
+</div>
+<div class="callout callout-style-default callout-yellow no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-7-contents" aria-controls="callout-7" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -323,27 +440,25 @@ div.callout-yellow.callout-style-default .callout-icon::before, div.callout-yell
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-4" class="callout-4-contents callout-collapse collapse">
+<div id="callout-7" class="callout-7-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<section id="description-3" class="level3">
-<h3 class="anchored" data-anchor-id="description-3">Description</h3>
+<section id="description-5" class="level3">
+<h3 class="anchored" data-anchor-id="description-5">Description</h3>
 <p>A 32 year old non-binary human in the <strong>army reserve</strong>.</p>
 <p><strong>Non-binary commando:</strong> They are the model of the perfect soldier with no sense of singular identity. Cap, combat trousers, combat shirt, and a flak vest all in a dark forest camo. The only non camo clothing being a pair of gleaming black boots.</p>
 <p><strong>Disciplined but enthralled:</strong> Excelled as a private due to their obsessions of fitness, health, and cleanliness. Failed as a sergeant because they tried to do everything themselves.</p>
 </section>
-<section id="connections-3" class="level3">
-<h3 class="anchored" data-anchor-id="connections-3">Connections</h3>
-<ul>
-<li>Grandchild of <strong>Almon</strong>: An old american pensioner. Max always looked up to them and their service when growing up. They never understood why Almon never liked talking about Vietnam.</li>
-<li>Trained with <strong>Emile</strong>: A famous folk musician known for his brilliance. Max trained with him as an army recruit. Though Max still likes Emile they don’t like his anti-war sentiments he puts in his songs.</li>
-</ul>
+<section id="connections-5" class="level3">
+<h3 class="anchored" data-anchor-id="connections-5">Connections</h3>
+<p>Grandchild of <strong>Almon</strong>: An old american pensioner. Max always looked up to them and their service when growing up. They never understood why Almon never liked talking about Vietnam.</p>
+<p>Trained with <strong>Emile</strong>: A famous folk musician known for his brilliance. You trained with him as an army recruit. Though you still like Emile you don’t like his anti-war sentiments he puts in his songs.</p>
 </section>
-<section id="stats-3" class="level3">
-<h3 class="anchored" data-anchor-id="stats-3">Stats</h3>
+<section id="stats-5" class="level3">
+<h3 class="anchored" data-anchor-id="stats-5">Stats</h3>
 <p><strong>STR</strong>: 18 <strong>DEX</strong>: 8 <strong>CTRL</strong> 11 <br><strong>HP</strong>: 6</p>
 </section>
-<section id="inventory-3" class="level3">
-<h3 class="anchored" data-anchor-id="inventory-3">Inventory</h3>
+<section id="inventory-4" class="level3">
+<h3 class="anchored" data-anchor-id="inventory-4">Inventory</h3>
 <ul>
 <li>Smartphone</li>
 <li>Combat vest (1 armor)</li>
@@ -356,106 +471,326 @@ div.callout-yellow.callout-style-default .callout-icon::before, div.callout-yell
 </div>
 </div>
 <div class="callout callout-style-default callout-yellow no-icon callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-8-contents" aria-controls="callout-8" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Yellow</span>Shweta (she/her)
+<span class="screen-reader-only">Yellow</span>Holger (he/him)
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-5" class="callout-5-contents callout-collapse collapse">
+<div id="callout-8" class="callout-8-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p><strong>STR</strong>: 13 <strong>DEX</strong>: 9 <strong>CTRL</strong> 13 <br><strong>HP</strong>: 2</p>
-<p>Background: Estate agent</p>
-<p>Inventory</p>
-<ul>
-<li>Smartphone</li>
-<li>Lockpick kit</li>
-<li>Torch</li>
-<li>Pictures of happy families at new homes</li>
-<li>Pepper spray</li>
-</ul>
-<section id="connections-4" class="level3">
-<h3 class="anchored" data-anchor-id="connections-4">Connections</h3>
-<ul>
-<li>Issy</li>
-<li>Chris</li>
-</ul>
-<p>Physique: Muscular | Face: Memorable | Speech: Gravelly Virtue: Honourable | Flaw: Vengeful | Misfortune: Addicted</p>
+<section id="description-6" class="level3">
+<h3 class="anchored" data-anchor-id="description-6">Description</h3>
+<p>A 43 year old Danish <strong>snooker commentator</strong>.</p>
+<p><strong>Denim Dane:</strong> A tall nondescript clean shaven man with a full head of brunette hair. He wears a black denim trench coat over a tan jumper over a white shirt. His sole piece of flair is a large strawberry pin.</p>
+<p><strong>Jolly but isolated:</strong> He is an incredibly chatty and joyous person. Yet he feels so alone in the UK, having arrived with his family from Denmark who have all returned home.</p>
 </section>
-</div>
-</div>
-</div>
-<div class="callout callout-style-default callout-yellow no-icon callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon no-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Yellow</span>Virgil (he/him)
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-6" class="callout-6-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p><strong>STR</strong>: 3 <strong>DEX</strong>: 15 <strong>CTRL</strong> 10 <br><strong>HP</strong>: 6</p>
-<p>Background: Post person</p>
-<p>Inventory</p>
-<ul>
-<li>Smartphone</li>
-<li>Large messenger bag</li>
-<li>Duct tape</li>
-<li>Dog bite proof jacket (1 armor)</li>
-<li>Fitness tracker</li>
-</ul>
-<section id="connections-5" class="level3">
-<h3 class="anchored" data-anchor-id="connections-5">Connections</h3>
-<ul>
-<li>Julie</li>
-<li>Jamie</li>
-</ul>
-<p>Physique: Athletic | Face: Broken | Speech: Cryptic Virtue: Tolerant | Flaw: Nervous | Misfortune: Precise</p>
-</section>
-</div>
-</div>
-</div>
-<div class="callout callout-style-default callout-yellow no-icon callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-7-contents" aria-controls="callout-7" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon no-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Yellow</span>Zoe (she/her)
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-7" class="callout-7-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p><strong>STR</strong>: 10 <strong>DEX</strong>: 12 <strong>CTRL</strong> 15 <br><strong>HP</strong>: 1</p>
-<p>Background: Gardener</p>
-<p>Inventory</p>
-<ul>
-<li>Smartphone</li>
-<li>Tough overalls</li>
-<li>Secateurs</li>
-<li>Trowel</li>
-<li>Gardening gloves</li>
-</ul>
 <section id="connections-6" class="level3">
 <h3 class="anchored" data-anchor-id="connections-6">Connections</h3>
+<p>Colleague with <strong>Georgina</strong>: A train spotting enthusiast she finds it hard to focus on other things. She recently started working as an assistant behind the scenes in snooker events. You share a bond of being “foreigners” to England.</p>
+<p>Fan of <strong>Emile</strong>: A famous folk musician known for his brilliance. You love his music and have seen him live multiple times.</p>
+</section>
+<section id="stats-6" class="level3">
+<h3 class="anchored" data-anchor-id="stats-6">Stats</h3>
+<p><strong>STR</strong>: 15 <strong>DEX</strong>: 15 <strong>CTRL</strong> 10 <br><strong>HP</strong>: 2</p>
+</section>
+<section id="inventory-5" class="level3">
+<h3 class="anchored" data-anchor-id="inventory-5">Inventory</h3>
 <ul>
-<li>Julie:</li>
-<li>Almon:</li>
+<li>Smartphone</li>
+<li>Snooker cue (d6)</li>
+<li>Snooker chalk cube</li>
+<li>Extra string mints</li>
+<li>Packet of biscuits</li>
 </ul>
-<p>Physique: Small | Face: Chiselled | Speech: Cryptic Virtue: Tolerant | Flaw: Greedy | Misfortune: Exiled</p>
 </section>
 </div>
 </div>
 </div>
+</section>
+<section id="fallouts" class="level2">
+<h2 class="anchored" data-anchor-id="fallouts">Fallouts</h2>
+<div class="grid-container-two-equal">
+<div class="g-col">
+<div class="callout callout-style-default callout-yellow no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-9-contents" aria-controls="callout-9" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Yellow</span>B1
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-9" class="callout-9-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<img src="../the_toll_of_unmeaning/images/BF1.png" width="400px">
+<p></p>
+<p><strong>Town crier.</strong> You can yell a cacophony of noise dealing damage in a 15ft cone in front of you (d6 <em>blast</em>).</p>
+</div>
+</div>
+</div>
+</div>
+<div class="g-col">
+<div class="callout callout-style-default callout-yellow no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-10-contents" aria-controls="callout-10" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Yellow</span>B2
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-10" class="callout-10-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<img src="../the_toll_of_unmeaning/images/BF2.png" width="400px">
+<p></p>
+<p><strong>Pig latin.</strong> Your tongue twists, transfiguring to that of a pig’s. Whilst talking you can decide who does and does not understand your speech. When you gain this fallout roll 3d6, if the total is higher than your current max STR, take the new result.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="grid-container-two-equal">
+<div class="g-col">
+<div class="callout callout-style-default callout-yellow no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-11-contents" aria-controls="callout-11" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Yellow</span>B3
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-11" class="callout-11-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<img src="../the_toll_of_unmeaning/images/BF3.png" width="400px">
+<p></p>
+<p><strong>Tower bell.</strong> Your heart takes on the form and noise of a deep bell. The warm sound helps keep outer forces from encroaching into your body. Gain 1d4 max CTRL (max 18).</p>
+</div>
+</div>
+</div>
+</div>
+<div class="g-col">
+<div class="callout callout-style-default callout-yellow no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-12-contents" aria-controls="callout-12" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Yellow</span>B4
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-12" class="callout-12-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<img src="../the_toll_of_unmeaning/images/BF4.png" width="400px">
+<p></p>
+<p><strong>Bell fried.</strong> When you hear the word bell you become frozen in place. To move/act you must repeat the word “bell” 7 times. Additionally, you grow 1d3 feet in height.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="grid-container-two-equal">
+<div class="g-col">
+<div class="callout callout-style-default callout-yellow no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-13-contents" aria-controls="callout-13" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Yellow</span>B5
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-13" class="callout-13-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<img src="../the_toll_of_unmeaning/images/BF5.png" width="400px">
+<p></p>
+<p><strong>Gong master.</strong> Your dominant hand turns to rubber whilst the forearm turns to wood, perfect to ring a gong/bell with. You suffer no negative effects by striking a bell with your gong arm which can deal d6 damage.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="g-col">
+<div class="callout callout-style-default callout-yellow no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-14-contents" aria-controls="callout-14" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Yellow</span>B6
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-14" class="callout-14-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<img src="../the_toll_of_unmeaning/images/BF6.png" width="400px">
+<p></p>
+<p><strong>Dullahan.</strong> Your head suddenly hits the ground, strange considering you can see your body is standing over you with no difficulty. Like the headless horseman your head and body are separated but you are alive and able to control both.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="grid-container-two-equal">
+<div class="g-col">
+<div class="callout callout-style-default callout-yellow no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-15-contents" aria-controls="callout-15" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Yellow</span>G1
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-15" class="callout-15-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<img src="../the_toll_of_unmeaning/images/GF1.png" width="400px">
+<p></p>
+<p><strong><em>Citrus medica var. sarcodactylis.</em></strong> Each of your hands grows out from the side wrapping around to enclose the palm. This growth is to accommodate your new finger. Gain +2d6 new fingers and half that (rounded up) DEX (max 18).</p>
+</div>
+</div>
+</div>
+</div>
+<div class="g-col">
+<div class="callout callout-style-default callout-yellow no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-16-contents" aria-controls="callout-16" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Yellow</span>G2
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-16" class="callout-16-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<img src="../the_toll_of_unmeaning/images/GF2.png" width="400px">
+<p></p>
+<p><strong><em>Dionaea muscipula.</em></strong> Small stiff hair like structures sparsely cover your body.They consist of your skin and flesh. The second time you are dealt damage (STR, or DEX) by the same entity you may make a free attack against them.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="grid-container-two-equal">
+<div class="g-col">
+<div class="callout callout-style-default callout-yellow no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-17-contents" aria-controls="callout-17" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Yellow</span>G3
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-17" class="callout-17-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<img src="../the_toll_of_unmeaning/images/GF3.png" width="400px">
+<p></p>
+<p><strong><em>Echium wildpretii.</em></strong> Small sunset red flowers grow from your arms. When uncovered they attract pollinating insects due to their high nectar content.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="g-col">
+<div class="callout callout-style-default callout-yellow no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-18-contents" aria-controls="callout-18" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Yellow</span>G4
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-18" class="callout-18-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<img src="../the_toll_of_unmeaning/images/GF4.png" width="400px">
+<p></p>
+<p><strong><em>Hydnora africana.</em></strong>: Your lower jaw bone splits in two allowing you to open it wide like a snake’s. Your saliva contains an enzyme from your mouth that dissolves plants. You bites can deal d12 damage to plants.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="grid-container-two-equal">
+<div class="g-col">
+<div class="callout callout-style-default callout-yellow no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-19-contents" aria-controls="callout-19" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Yellow</span>G5
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-19" class="callout-19-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<img src="../the_toll_of_unmeaning/images/GF5.png" width="400px">
+<p></p>
+<p><strong><em>Nepenthes.</em></strong>: Seven small red crabs spawn and now live within your stomach. After you eat, therefore feeding them, you can give the crabs a simple command. They will emerge from large lipped orifices on your belly, attempt to complete the task, before returning to their home, you.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="g-col">
+<div class="callout callout-style-default callout-yellow no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-20-contents" aria-controls="callout-20" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Yellow</span>G6
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-20" class="callout-20-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<img src="../the_toll_of_unmeaning/images/GF6.png" width="400px">
+<p></p>
+<p><strong><em>Rhizophora mangle.</em></strong>: Each of your <a href="https://en.wikipedia.org/wiki/Long_bone">long bones</a> split into multiple root like structures, piercing skin, before rejoining into one at both ends. Roll 1d6 and gain that much STR (max 18) whilst losing that much DEX (min 1). Additionally, gain 1 Armor.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="callout callout-style-default callout-yellow no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-21-contents" aria-controls="callout-21" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Yellow</span>Creeping fallout
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-21" class="callout-21-contents callout-collapse collapse">
+<section id="chimerafication-creeping-fallout" class="level3 callout-body-container callout-body">
+<h3 class="anchored" data-anchor-id="chimerafication-creeping-fallout">Chimerafication creeping fallout</h3>
+<p>Gain one of the below fallouts when you gain this. At subsequent instances of receiving a fallout you gain another of the below fallouts till you have received them all.</p>
+<ol type="1">
+<li><strong>Chimaera.</strong> Your teeth combine forming into 6 tooth plates, 4 on the top jaw and 2 on the bottom. You gain gills.</li>
+<li><strong>Goat.</strong> Your pupils turn into horizontal slits. You can breath out a small amount of fire safely. If you use it as a weapon (d6, <em>blast</em>) you will also suffer the damage as the great flames burn your throat and mouth.</li>
+<li><strong>Lion.</strong> If you are male you grow a mighty mane covering your entire head but not your face, if cut it grows back overnight. If you are female all your head hair is instantly cut to a buzz cut length and cannot grow longer. Either way increase your STR by d4 (max 18).</li>
+<li><strong>Snake.</strong> When you gain this fallout a snake grows out from the top of your head. At the start of everyday roll a d6, on a 1 a new snake grows. These snakes are attached to you, understand you, and will obey you.</li>
+</ol>
+</section>
+</div>
+</div>
 
 
+</section>
 </section>
 
 </main> <!-- /main -->
@@ -1354,7 +1689,7 @@ window.onload = function() {
       &nbsp;
     </div>   
     <div class="nav-footer-center">
-<p><a href="https://liminalhorrorrpg.com/3pp/"><img src="./images/Compatible with Liminal Horror 3 yellow.png" alt="LH" height="60"></a></p>
+<p><a href="https://liminalhorrorrpg.com/3pp/"><img src="../images/Compatible with Liminal Horror 3 yellow.png" alt="LH" height="60"></a></p>
 </div>
     <div class="nav-footer-right">
       &nbsp;

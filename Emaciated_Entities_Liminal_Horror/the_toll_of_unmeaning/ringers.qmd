@@ -1,11 +1,238 @@
 # Ringers
 
 This page includes various pre-gens that can be run in this scenario.
-They are in expandable boxes so you can share this page with 
 
-Below is a link you can share with your players containing each character in an expandable box so they can write down their information without being spoiled.
+Below is a link you can share with your players containing each character in a collapsed expandable box so they can write down their information without being spoiled.
+The bottom also contains fallouts in the same types of boxes.
 
+[Player info](/the_toll_of_unmeaning/player_info.qmd)
 
-::: {.yellow icon=false}
-## 
-:::
+## Denise (she/her)
+
+### Description
+
+A 24 years young **junior banker** living in London.
+
+**Party banker:**
+Once extremely smart in her banking skirt suit she's instead ready to let loose.
+Rolled up skirt and sleeves proudly show off currency tribal tattoos.
+An unbuttoned shirt reveals a tight tank top matching a toned muscular body.
+
+**Supportive yet self-deprecating:**
+She is a tolerant person, always taking people as they are and seeing the best in them.
+In contrast she always sees the worst in herself, always striving to improve.
+
+### Connections
+
+Cousin of **Chris**: An anxious analog tech hipster carrying out a PhD in the misinterpretation of historical artifacts at the University of Southampton. You were both quite close growing up but both your lives are busy now. You were both able to see each other recently and play some pool as you are in Southampton for a work trip.
+
+Uni friend with **Georgina**: A train spotting enthusiast she finds it hard to focus on other things. You went to the University of Edinburgh together and both joined the trainspotting society. She loved the trains, you loved the drinking afterwards.
+
+### Stats
+
+**STR**: 10 **DEX**: 9 **CTRL** 11 <br>**HP**: 3
+
+### Inventory
+
+- Smartphone
+- Expensive watch
+- Uppers
+- Cigarettes and fancy lighter
+- Selfie stick
+
+## Shweta (she/her)
+
+### Description
+
+A 39 year old **estate agent**. 
+
+**Bollywood hiker:**
+A natural indian beauty with flowing red-tinged black hair.
+Wearing a long puffer jacket and leggings covered in colourful patterns, she's ready to climb a mountain.
+That, or dance to "Naatu Naatu" with some equally magnificent people.
+
+**Passionate yet melancholic:**
+She truly believes in helping others in any way she can, ecstatic to see her work bring family and homes together.
+However, she has had to start from scratch in Southampton, separated from her family and home.
+
+### Connections
+
+Sister in-law of **Issy**: She's your brother's Irish wife's sister. Your mother badgered you to get her a job at your letting agency in Wolverhampton since you were assistant manager. It ended so poorly you decided to leave Wolverhampton completely.
+
+Ex of **Chris**: An anxious analog tech hipster carrying out a PhD. You moved to Southampton recently for a job at Loadsbys. You were both part of the same friend group generally getting together to watch various VHS films. You both dated for a wonderful year before silently separating due to both your workloads increasing.
+
+### Stats
+
+**STR**: 13 **DEX**: 9 **CTRL** 13 <br>**HP**: 2
+
+### Inventory
+
+- Smartphone
+- Lockpick kit
+- Torch
+- Pictures of happy families at new homes
+- Pepper spray
+
+## Jude (he/him)
+
+### Description
+
+A 60 year old **Local takeaway staff**, i.e. owner of a family run chippy. Based in Lyndhurst, the New Forest, its called The King's chippy (once The Queen's chippy).
+
+**Royalist cook:**
+Who's red, white, and blue, and covered in grease stains? 
+Jude.
+With matching striped apron and suspenders you may think he just likes the colours if not for his abundance of union jack paper forage hats.
+
+**Reliable yet stubborn:**
+He strives to be a boon to those that have earned his loyalty.
+He fails to realise that some should lose it.
+
+### Connections
+
+Uncle of **Issy**: A young Irish lass who can't hold down a job. You hired Issy for a while but she was a waste of space.
+
+**Jamie** is a patron: A professor of history at The University of Southampton, she studies bells. She comes in every Friday to treat her family with a chippy. You and her kids are friends at school.
+
+### Stats
+
+**STR**: 10 **DEX**: 9 **CTRL** 9 <br>**HP**: 2
+
+### Inventory
+
+- Smartphone
+- Kitchen knife (d6)
+- Bottle of cooking oil
+- Pies
+- Apron
+
+## Virgil (he/him)
+
+### Description
+
+A 78 year old **ex-postperson**.
+
+**Military postman:**
+The spitting image of a world war I temporary gentleman.
+Outfitted with dress cap and tunic uniform jacket adorned with metal pins and secured with sturdy leather belts.
+The illusion is ripped asunder with the inclusion of a worn Royal mail postman's bag.
+
+**Alert but uneasy:**
+He keeps active and sociable in retirement with war re-enactment.
+Unfortunately after a bad dog attack he was forced to retire early, 15 years on and it still haunts his mind and ankle.  
+
+### Connections
+
+Grandfather of **Julie**: She's an influencer, whatever that means. She's shown some of the younger re-enactors some tips and tricks to promote your group. You are proud of her, she works hard and loves what she does.  
+
+Fan of **Jamie's**: A professor of history at The University of Southampton. You've read a bunch of history books and very much enjoy Jamie's. Though not the most engaging you appreciate them for being incredibly well researched and truthful.
+
+### Stats
+
+**STR**: 3 **DEX**: 15 **CTRL** 10 <br>**HP**: 6
+
+### Inventory
+
+- Smartphone
+- Large messenger bag
+- Duct tape
+- Dog bite proof jacket (1 armor)
+- Fitness tracker
+
+## Zoe (she/her)
+
+### Description
+
+A 25 year old gardener at Oxbury Gardens.
+
+**Activist gardener**:
+Grass and mud stained overalls overgrown with pins and badges make her look like a flowering tree.
+These "blooms" contain all the colours of the rainbow with many having an orange to white to purple colouration (lesbian flag).
+
+**Fostering yet ruthless**:
+A green thumb through and through she relishes in seeing her plants grow and thrive.
+But creation needs destruction and she takes equal pleasure in ripping out the weeds and the weak.
+
+### Connections
+
+Girlfriend of **Julie**: An influencer fitness instructor known for using lively folktronic music in her videos. She's an amazing, caring, and beautiful girlfriend. Pity you have to keep it on the down low to not upset her followers.
+ 
+Friend of **Almon**: A war veteran of Vietnam. He frequently came to the Rare space garden for dementia with his wife Cherry but has been coming by himself recently.
+
+### Stats
+
+**STR**: 10 **DEX**: 12 **CTRL** 15 <br>**HP**: 1
+
+Inventory
+
+- Smartphone
+- Tough overalls
+- Secateurs
+- Trowel
+- Gardening gloves
+
+## Max (they/them)
+
+### Description
+
+A 32 year old non-binary human in the **army reserve**. 
+
+**Non-binary commando:**
+They are the model of the perfect soldier with no sense of singular identity.
+Cap, combat trousers, combat shirt, and a flak vest all in a dark forest camo.
+The only non camo clothing being a pair of gleaming black boots.
+
+**Disciplined but enthralled:**
+Excelled as a private due to their obsessions of fitness, health, and cleanliness.
+Failed as a sergeant because they tried to do everything themselves.
+
+### Connections
+
+Grandchild of **Almon**: An old american pensioner. Max always looked up to them and their service when growing up. They never understood why Almon never liked talking about Vietnam.
+
+Trained with **Emile**: A famous folk musician known for his brilliance. You trained with him as an army recruit. Though you still like Emile you don't like his anti-war sentiments he puts in his songs.
+
+### Stats
+
+**STR**: 18 **DEX**: 8 **CTRL** 11 <br>**HP**: 6
+
+### Inventory
+
+- Smartphone
+- Combat vest (1 armor)
+- Combat knife (d6)
+- Camo paint
+- Night vision monocular
+
+## Holger (he/him)
+
+### Description
+
+A 43 year old Danish **snooker commentator**. 
+
+**Denim Dane:**
+A tall nondescript clean shaven man with a full head of brunette hair.
+He wears a black denim trench coat over a tan jumper over a white shirt.
+His sole piece of flair is a large strawberry pin.
+
+**Jolly but isolated:**
+He is an incredibly chatty and joyous person.
+Yet he feels so alone in the UK, having arrived with his family from Denmark who have all returned home.
+
+### Connections
+
+Colleague with **Georgina**: A train spotting enthusiast she finds it hard to focus on other things. She recently started working as an assistant behind the scenes in snooker events. You share a bond of being "foreigners" to England.
+
+Fan of **Emile**: A famous folk musician known for his brilliance. You love his music and have seen him live multiple times.
+
+### Stats
+
+**STR**: 15 **DEX**: 15 **CTRL** 10 <br>**HP**: 2
+
+### Inventory
+
+- Smartphone
+- Snooker cue (d6)
+- Snooker chalk cube
+- Extra string mints
+- Packet of biscuits

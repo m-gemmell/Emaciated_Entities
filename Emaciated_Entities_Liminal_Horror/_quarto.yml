@@ -169,6 +169,7 @@ website:
         - href: the_toll_of_unmeaning/east_locations.qmd
         - href: the_toll_of_unmeaning/bridge.qmd
         - href: the_toll_of_unmeaning/west_locations.qmd
+      - href: the_toll_of_unmeaning\ringers.qmd
 format:
   html:
     fig-width: 10.2
@@ -197,5 +198,8 @@ format:
 custom-callout:
   yellow:
     color: "#fff740"
+  pink-exclamation:
+    color: "#ff65a3"
+    icon-symbol: "fa-exclamation"
 filters:
 - custom-callout

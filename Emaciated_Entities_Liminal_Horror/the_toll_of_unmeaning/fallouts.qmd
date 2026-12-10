@@ -20,16 +20,16 @@ If the reroll is yet again a fallout another character has previously gained rol
 ## Sticky note version
 
 <div class="square_image">
-  <img src="/the_toll_of_unmeaning/images/town_crier.png" width="300px"></a></p>
-  <img src="/the_toll_of_unmeaning/images/pig_latin.png" width="300px"></a></p>
+  <img src="/the_toll_of_unmeaning/images/BF1.png" width="300px"></a></p>
+  <img src="/the_toll_of_unmeaning/images/BF2.png" width="300px"></a></p>
 </div>
 <div class="square_image">
-  <img src="/the_toll_of_unmeaning/images/tower_bell.png" width="300px"></a></p>
-  <img src="/the_toll_of_unmeaning/images/bell_fried.png" width="300px"></a></p>
+  <img src="/the_toll_of_unmeaning/images/BF3.png" width="300px"></a></p>
+  <img src="/the_toll_of_unmeaning/images/BF4.png" width="300px"></a></p>
 </div>
 <div class="square_image">
-  <img src="/the_toll_of_unmeaning/images/gong_master.png" width="300px"></a></p>
-  <img src="/the_toll_of_unmeaning/images/dullahan.png" width="300px"></a></p>
+  <img src="/the_toll_of_unmeaning/images/BF5.png" width="300px"></a></p>
+  <img src="/the_toll_of_unmeaning/images/BF6.png" width="300px"></a></p>
 </div>
 <br> 
 
@@ -49,10 +49,26 @@ The images above are all separate images so you can save/copy each one to send t
 
 ## Garden fallouts
 
+## Sticky note version
+
+<div class="square_image">
+  <img src="/the_toll_of_unmeaning/images/GF1.png" width="300px"></a></p>
+  <img src="/the_toll_of_unmeaning/images/GF2.png" width="300px"></a></p>
+</div>
+<div class="square_image">
+  <img src="/the_toll_of_unmeaning/images/GF3.png" width="300px"></a></p>
+  <img src="/the_toll_of_unmeaning/images/GF4.png" width="300px"></a></p>
+</div>
+<div class="square_image">
+  <img src="/the_toll_of_unmeaning/images/GF5.png" width="300px"></a></p>
+  <img src="/the_toll_of_unmeaning/images/GF6.png" width="300px"></a></p>
+</div>
+<br> 
+
 ### Text version
 
 1. ***Citrus medica var. sarcodactylis.*** Each of your hands grows out from the side wrapping around to enclose the palm. This growth is to accommodate your new finger. Gain +2d6 new fingers and half that (rounded up) DEX (max 18).
-2. ***Dionaea muscipula.*** Small stiff hair like structures sparsely cover your body.The consist of your skin and flesh. The second time you are dealt damage (STR, or DEX) by the same entity you may make a free attack against them.
+2. ***Dionaea muscipula.*** Small stiff hair like structures sparsely cover your body.They consist of your skin and flesh. The second time you are dealt damage (STR, or DEX) by the same entity you may make a free attack against them.
 3. ***Echium wildpretii.*** Small sunset red flowers grow from your arms. When uncovered they attract pollinating insects due to their high nectar content.  
 4. ***Hydnora africana.***: Your lower jaw bone splits in two allowing you to open it wide like a snake's. Your saliva contains an enzyme from your mouth that dissolves plants. You bites can deal d12 damage to plants.
 5. ***Nepenthes.***: Seven small red crabs spawn and now live within your stomach. After you eat, therefore feeding them, you can give the crabs a simple command. They will emerge from large lipped orifices on your belly, attempt to complete the task, before returning to their home, you.

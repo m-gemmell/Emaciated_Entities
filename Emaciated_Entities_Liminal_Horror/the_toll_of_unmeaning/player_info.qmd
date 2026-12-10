@@ -1,0 +1,405 @@
+# Toll of unmeaning player info
+
+This page includes collapsed expandable boxes for pre-gens and fallouts of the "Why does the bell toll?" scenario.
+
+::: {.pink-exclamation icon=false collapse="false"}
+## No peeking!
+Players! Don't look in the collapsible boxes. Your facilitator will tell you which ones you can look in and when.
+:::
+
+## Pre-gens
+
+Each pregen has a NPC connection.
+Below the pregens beside each other (with a - between them) have one shared connection.
+This is the same as the order of the collapsible boxes further below.
+
+Denise - Shweta - Jude - Virgil - Zoe - Max - Holger - Denise
+
+To ensure all players have at least one shared connection have them take turns choosing an investigator based on name alone. 
+The first player can choose any investigator.
+Subsequent players can only choose an investigator who directly neighbours an investigator already chosen.
+
+::: {.yellow icon=false collapse="true"}
+## Denise (she/her)
+
+### Description
+
+A 24 years young **junior banker** living in London.
+
+**Party banker:**
+Once extremely smart in her banking skirt suit she's instead ready to let loose.
+Rolled up skirt and sleeves proudly show off currency tribal tattoos.
+An unbuttoned shirt reveals a tight tank top matching a toned muscular body.
+
+**Supportive yet self-deprecating:**
+She is a tolerant person, always taking people as they are and seeing the best in them.
+In contrast she always sees the worst in herself, always striving to improve.
+
+### Connections
+
+Cousin of **Chris**: An anxious analog tech hipster carrying out a PhD in the misinterpretation of historical artifacts at the University of Southampton. You were both quite close growing up but both your lives are busy now. You were both able to see each other recently and play some pool as you are in Southampton for a work trip.
+
+Uni friend with **Georgina**: A train spotting enthusiast she finds it hard to focus on other things. You went to the University of Edinburgh together and both joined the trainspotting society. She loved the trains, you loved the drinking afterwards.
+
+### Stats
+
+**STR**: 10 **DEX**: 9 **CTRL** 11 <br>**HP**: 3
+
+### Inventory
+
+- Smartphone
+- Expensive watch
+- Uppers
+- Cigarettes and fancy lighter
+- Selfie stick
+:::
+
+::: {.yellow icon=false collapse="true"}
+## Shweta (she/her)
+
+### Description
+
+A 39 year old **estate agent**. 
+
+**Bollywood hiker:**
+A natural indian beauty with flowing red-tinged black hair.
+Wearing a long puffer jacket and leggings covered in colourful patterns, she's ready to climb a mountain.
+That, or dance to "Naatu Naatu" with some equally magnificent people.
+
+**Passionate yet melancholic:**
+She truly believes in helping others in any way she can, ecstatic to see her work bring family and homes together.
+However, she has had to start from scratch in Southampton, separated from her family and home.
+
+### Connections
+
+Sister in-law of **Issy**: She's your brother's Irish wife's sister. Your mother badgered you to get her a job at your letting agency in Wolverhampton since you were assistant manager. It ended so poorly you decided to leave Wolverhampton completely.
+
+Ex of **Chris**: An anxious analog tech hipster carrying out a PhD. You moved to Southampton recently for a job at Loadsbys. You were both part of the same friend group generally getting together to watch various VHS films. You both dated for a wonderful year before silently separating due to both your workloads increasing.
+
+### Stats
+
+**STR**: 13 **DEX**: 9 **CTRL** 13 <br>**HP**: 2
+
+### Inventory
+
+- Smartphone
+- Lockpick kit
+- Torch
+- Pictures of happy families at new homes
+- Pepper spray
+:::
+
+::: {.yellow icon=false collapse="true"}
+## Jude (he/him)
+
+### Description
+
+A 60 year old **Local takeaway staff**, i.e. owner of a family run chippy. Based in Lyndhurst, the New Forest, its called The King's chippy (once The Queen's chippy).
+
+**Royalist cook:**
+Who's red, white, and blue, and covered in grease stains? 
+Jude.
+With matching striped apron and suspenders you may think he just likes the colours if not for his abundance of union jack paper forage hats.
+
+**Reliable yet stubborn:**
+He strives to be a boon to those that have earned his loyalty.
+He fails to realise that some should lose it.
+
+### Connections
+
+Uncle of **Issy**: A young Irish lass who can't hold down a job. You hired Issy for a while but she was a waste of space.
+
+**Jamie** is a patron: A professor of history at The University of Southampton, she studies bells. She comes in every Friday to treat her family with a chippy. You and her kids are friends at school.
+
+### Stats
+
+**STR**: 10 **DEX**: 9 **CTRL** 9 <br>**HP**: 2
+
+### Inventory
+
+- Smartphone
+- Kitchen knife (d6)
+- Bottle of cooking oil
+- Pies
+- Apron
+:::
+
+::: {.yellow icon=false collapse="true"}
+## Virgil (he/him)
+
+### Description
+
+A 78 year old **ex-postperson**.
+
+**Military postman:**
+The spitting image of a world war I temporary gentleman.
+Outfitted with dress cap and tunic uniform jacket adorned with metal pins and secured with sturdy leather belts.
+The illusion is ripped asunder with the inclusion of a worn Royal mail postman's bag.
+
+**Alert but uneasy:**
+He keeps active and sociable in retirement with war re-enactment.
+Unfortunately after a bad dog attack he was forced to retire early, 15 years on and it still haunts his mind and ankle.  
+
+### Connections
+
+Grandfather of **Julie**: She's an influencer, whatever that means. She's shown some of the younger re-enactors some tips and tricks to promote your group. You are proud of her, she works hard and loves what she does.  
+
+Fan of **Jamie's**: A professor of history at The University of Southampton. You've read a bunch of history books and very much enjoy Jamie's. Though not the most engaging you appreciate them for being incredibly well researched and truthful.
+
+### Stats
+
+**STR**: 3 **DEX**: 15 **CTRL** 10 <br>**HP**: 6
+
+### Inventory
+
+- Smartphone
+- Large messenger bag
+- Duct tape
+- Dog bite proof jacket (1 armor)
+- Fitness tracker
+:::
+
+::: {.yellow icon=false collapse="true"}
+## Zoe (she/her)
+
+### Description
+
+A 25 year old gardener at Oxbury Gardens.
+
+**Activist gardener**:
+Grass and mud stained overalls overgrown with pins and badges make her look like a flowering tree.
+These "blooms" contain all the colours of the rainbow with many having an orange to white to purple colouration (lesbian flag).
+
+**Fostering yet ruthless**:
+A green thumb through and through she relishes in seeing her plants grow and thrive.
+But creation needs destruction and she takes equal pleasure in ripping out the weeds and the weak.
+
+### Connections
+
+Girlfriend of **Julie**: An influencer fitness instructor known for using lively folktronic music in her videos. She's an amazing, caring, and beautiful girlfriend. Pity you have to keep it on the down low to not upset her followers.
+ 
+Friend of **Almon**: A war veteran of Vietnam. He frequently came to the Rare space garden for dementia with his wife Cherry but has been coming by himself recently.
+
+### Stats
+
+**STR**: 10 **DEX**: 12 **CTRL** 15 <br>**HP**: 1
+
+Inventory
+
+- Smartphone
+- Tough overalls
+- Secateurs
+- Trowel
+- Gardening gloves
+:::
+
+::: {.yellow icon=false collapse="true"}
+## Max (they/them)
+
+### Description
+
+A 32 year old non-binary human in the **army reserve**. 
+
+**Non-binary commando:**
+They are the model of the perfect soldier with no sense of singular identity.
+Cap, combat trousers, combat shirt, and a flak vest all in a dark forest camo.
+The only non camo clothing being a pair of gleaming black boots.
+
+**Disciplined but enthralled:**
+Excelled as a private due to their obsessions of fitness, health, and cleanliness.
+Failed as a sergeant because they tried to do everything themselves.
+
+### Connections
+
+Grandchild of **Almon**: An old american pensioner. Max always looked up to them and their service when growing up. They never understood why Almon never liked talking about Vietnam.
+
+Trained with **Emile**: A famous folk musician known for his brilliance. You trained with him as an army recruit. Though you still like Emile you don't like his anti-war sentiments he puts in his songs.
+
+### Stats
+
+**STR**: 18 **DEX**: 8 **CTRL** 11 <br>**HP**: 6
+
+### Inventory
+
+- Smartphone
+- Combat vest (1 armor)
+- Combat knife (d6)
+- Camo paint
+- Night vision monocular
+:::
+
+::: {.yellow icon=false collapse="true"}
+## Holger (he/him)
+
+### Description
+
+A 43 year old Danish **snooker commentator**. 
+
+**Denim Dane:**
+A tall nondescript clean shaven man with a full head of brunette hair.
+He wears a black denim trench coat over a tan jumper over a white shirt.
+His sole piece of flair is a large strawberry pin.
+
+**Jolly but isolated:**
+He is an incredibly chatty and joyous person.
+Yet he feels so alone in the UK, having arrived with his family from Denmark who have all returned home.
+
+### Connections
+
+Colleague with **Georgina**: A train spotting enthusiast she finds it hard to focus on other things. She recently started working as an assistant behind the scenes in snooker events. You share a bond of being "foreigners" to England.
+
+Fan of **Emile**: A famous folk musician known for his brilliance. You love his music and have seen him live multiple times.
+
+### Stats
+
+**STR**: 15 **DEX**: 15 **CTRL** 10 <br>**HP**: 2
+
+### Inventory
+
+- Smartphone
+- Snooker cue (d6)
+- Snooker chalk cube
+- Extra string mints
+- Packet of biscuits
+:::
+
+## Fallouts
+
+<div class="grid-container-two-equal">
+<div class="g-col">
+
+::: {.yellow icon=false collapse="true"}
+## B1
+<img src="/the_toll_of_unmeaning/images/BF1.png" width="400px"></a></p>
+
+__Town crier.__ You can yell a cacophony of noise dealing damage in a 15ft cone in front of you (d6 _blast_).
+:::
+</div>
+<div class="g-col">
+
+::: {.yellow icon=false collapse="true"}
+## B2
+<img src="/the_toll_of_unmeaning/images/BF2.png" width="400px"></a></p>
+
+__Pig latin.__ Your tongue twists, transfiguring to that of a pig's. Whilst talking you can decide who does and does not understand your speech. When you gain this fallout roll 3d6, if the total is higher than your current max STR, take the new result.
+:::
+</div>
+</div>
+
+<div class="grid-container-two-equal">
+<div class="g-col">
+::: {.yellow icon=false collapse="true"}
+## B3
+<img src="/the_toll_of_unmeaning/images/BF3.png" width="400px"></a></p>
+
+__Tower bell.__ Your heart takes on the form and noise of a deep bell. The warm sound helps keep outer forces from encroaching into your body. Gain 1d4 max CTRL (max 18).
+:::
+</div>
+<div class="g-col">
+
+::: {.yellow icon=false collapse="true"}
+## B4
+<img src="/the_toll_of_unmeaning/images/BF4.png" width="400px"></a></p>
+
+__Bell fried.__ When you hear the word bell you become frozen in place. To move/act you must repeat the word “bell” 7 times. Additionally, you grow 1d3 feet in height.
+:::
+</div>
+</div>
+
+<div class="grid-container-two-equal">
+<div class="g-col">
+
+::: {.yellow icon=false collapse="true"}
+## B5
+<img src="/the_toll_of_unmeaning/images/BF5.png" width="400px"></a></p>
+
+__Gong master.__ Your dominant hand turns to rubber whilst the forearm turns to wood, perfect to ring a gong/bell with. You suffer no negative effects by striking a bell with your gong arm which can deal d6 damage.
+:::
+</div>
+<div class="g-col">
+
+::: {.yellow icon=false collapse="true"}
+## B6
+<img src="/the_toll_of_unmeaning/images/BF6.png" width="400px"></a></p>
+
+__Dullahan.__ Your head suddenly hits the ground, strange considering you can see your body is standing over you with no difficulty. Like the headless horseman your head and body are separated but you are alive and able to control both.
+
+:::
+</div>
+</div>
+
+<div class="grid-container-two-equal">
+<div class="g-col">
+
+::: {.yellow icon=false collapse="true"}
+## G1
+<img src="/the_toll_of_unmeaning/images/GF1.png" width="400px"></a></p>
+
+***Citrus medica var. sarcodactylis.*** Each of your hands grows out from the side wrapping around to enclose the palm. This growth is to accommodate your new finger. Gain +2d6 new fingers and half that (rounded up) DEX (max 18).
+:::
+</div>
+<div class="g-col">
+
+::: {.yellow icon=false collapse="true"}
+## G2
+<img src="/the_toll_of_unmeaning/images/GF2.png" width="400px"></a></p>
+
+***Dionaea muscipula.*** Small stiff hair like structures sparsely cover your body.They consist of your skin and flesh. The second time you are dealt damage (STR, or DEX) by the same entity you may make a free attack against them.
+:::
+</div>
+</div>
+
+<div class="grid-container-two-equal">
+<div class="g-col">
+
+::: {.yellow icon=false collapse="true"}
+## G3
+<img src="/the_toll_of_unmeaning/images/GF3.png" width="400px"></a></p>
+
+***Echium wildpretii.*** Small sunset red flowers grow from your arms. When uncovered they attract pollinating insects due to their high nectar content.
+:::
+</div>
+<div class="g-col">
+
+::: {.yellow icon=false collapse="true"}
+## G4
+<img src="/the_toll_of_unmeaning/images/GF4.png" width="400px"></a></p>
+
+***Hydnora africana.***: Your lower jaw bone splits in two allowing you to open it wide like a snake's. Your saliva contains an enzyme from your mouth that dissolves plants. You bites can deal d12 damage to plants.
+:::
+</div>
+</div>
+
+<div class="grid-container-two-equal">
+<div class="g-col">
+
+::: {.yellow icon=false collapse="true"}
+## G5
+<img src="/the_toll_of_unmeaning/images/GF5.png" width="400px"></a></p>
+
+***Nepenthes.***: Seven small red crabs spawn and now live within your stomach. After you eat, therefore feeding them, you can give the crabs a simple command. They will emerge from large lipped orifices on your belly, attempt to complete the task, before returning to their home, you.
+:::
+</div>
+<div class="g-col">
+
+::: {.yellow icon=false collapse="true"}
+## G6
+<img src="/the_toll_of_unmeaning/images/GF6.png" width="400px"></a></p>
+
+***Rhizophora mangle.***: Each of your [long bones](https://en.wikipedia.org/wiki/Long_bone) split into multiple root like structures, piercing skin, before rejoining into one at both ends. Roll 1d6 and gain that much STR (max 18) whilst losing that much DEX (min 1). Additionally, gain 1 Armor.
+:::
+</div>
+</div>
+
+::: {.yellow icon=false collapse="true"}
+## Creeping fallout
+### Chimerafication creeping fallout
+
+Gain one of the below fallouts when you gain this.
+At subsequent instances of receiving a fallout you gain another of the below fallouts till you have received them all.
+
+1. **Chimaera.** Your teeth combine forming into 6 tooth plates, 4 on the top jaw and 2 on the bottom. You gain gills.
+2. **Goat.** Your pupils turn into horizontal slits. You can breath out a small amount of fire safely. If you use it as a weapon (d6, *blast*) you will also suffer the damage as the great flames burn your throat and mouth.
+3. **Lion.** If you are male you grow a mighty mane covering your entire head but not your face, if cut it grows back overnight. If you are female all your head hair is instantly cut to a buzz cut length and cannot grow longer. Either way increase your STR by d4 (max 18).
+4. **Snake.** When you gain this fallout a snake grows out from the top of your head. At the start of everyday roll a d6, on a 1 a new snake grows. These snakes are attached to you, understand you, and will obey you.
+:::
