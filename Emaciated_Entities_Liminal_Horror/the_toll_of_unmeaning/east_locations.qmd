@@ -10,7 +10,7 @@ East locations cannot directly connect to [West locations](/the_toll_of_unmeanin
 
 <div class="grid-container">
 <div class="g-col">
-![](images/heather_garden.png)
+![](images/heather_garden.png){style="rotate: -1deg"}
 
 </div>
 <div class="g-col">
@@ -25,7 +25,7 @@ An enveloping aroma of heather creates a homely vibe.
 
 <div class="grid-container">
 <div class="g-col">
-![](images/herbaceous_garden.png)
+![](images/herbaceous_garden.png){style="rotate: 2deg"}
 
 </div>
 <div class="g-col">
@@ -40,7 +40,7 @@ Where there was once herbs, now poppies of red, purple, yellow, and white have c
 
 <div class="grid-container">
 <div class="g-col">
-![](images/iris_garden.png)
+![](images/iris_garden.png){style="rotate: 1deg"}
 
 </div>
 <div class="g-col">
@@ -58,7 +58,7 @@ In the centre the flowers are an all consuming black, made darker by the encircl
 
 <div class="grid-container">
 <div class="g-col">
-![](images/the_park.png){width="500"}
+![](images/the_park.png){style="rotate: -2.5deg"}
 
 </div>
 <div class="g-col">
@@ -75,7 +75,7 @@ No stars, no moon, no light fills the void.
 
 <div class="grid-container">
 <div class="g-col">
-![](images/nursery_glade.png)
+![](images/nursery_glade.png){style="rotate: -1.5deg"}
 
 </div>
 <div class="g-col">
@@ -92,7 +92,7 @@ Its emitter shrouded by the quivering flower buds.
 
 <div class="grid-container">
 <div class="g-col">
-![](images/oxbury_house.png)
+![](images/oxbury_house.png){style="rotate: 1.5deg"}
 
 </div>
 <div class="g-col">
@@ -110,10 +110,10 @@ They are towering tapering plants covered in small sunset flowers beset by raven
 </div>
 </div>
 
-<div class="grid-text-pic">
-<div class="g-col">
 ### Gramophone head
 
+<div class="grid-text-pic">
+<div class="g-col">
 __STR__: 10 __DEX__: 12 __CTRL__: 6<br> 
 __HP__: 4
 
@@ -129,13 +129,9 @@ Possible solutions:
 
 1. Record the noise then reverse the recording.
 2. Physically spin the record in reverse.
-
-Ritual step:
-
-> “The fourth step is to play a heptatonic scale.”
 </div>
 <div class="g-col">
-
+![](images/guillotined/Gramophone_head_polaroid.png){style="rotate: 5.5deg"}
 </div>
 </div>
 
@@ -143,7 +139,7 @@ Ritual step:
 
 <div class="grid-container">
 <div class="g-col">
-![](images/rare_space_garden.png)
+![](images/rare_space_garden.png){style="rotate: -2.5deg"}
 
 </div>
 <div class="g-col">
@@ -158,10 +154,10 @@ Crown of lashes and murderous actions make them the new king conquerors of this 
 </div>
 </div>
 
-<div class="grid-text-pic">
-<div class="g-col">
 ### Rotary phone head
 
+<div class="grid-text-pic">
+<div class="g-col">
 __STR__: 6 __DEX__: 6 __CTRL__: 6 
 __HP__: 2
 
@@ -177,13 +173,9 @@ Possible solutions:
 
 1. Replace old phone with newer phone.
 2. Repair rotary phone.
-
-Ritual step:
-
-> “The third step is to lay seven flowers below the bell.”
 </div>
 <div class="g-col">
-
+![](images/guillotined/Rotary_phone_head_polaroid.png){style="rotate: 8deg"}
 </div>
 </div>
 
@@ -191,7 +183,7 @@ Ritual step:
 
 <div class="grid-container">
 <div class="g-col">
-![](images/sakura_cherry_garden.png)
+![](images/sakura_cherry_garden.png){style="rotate:0.5deg"}
 
 </div>
 <div class="g-col">
@@ -212,7 +204,7 @@ Provides 1 stability whilst in a character's inventory. If the character reaches
 
 <div class="grid-container">
 <div class="g-col">
-![](images/sundial_garden.png)
+![](images/sundial_garden.png){style="rotate: -2deg"}
 
 </div>
 <div class="g-col">
@@ -232,10 +224,10 @@ It wears a waistcoat and shirt over its lithe torso and a typewriter above it.
 </div>
 </div>
 
-<div class="grid-text-pic">
-<div class="g-col">
 ### Typewriter head
 
+<div class="grid-text-pic">
+<div class="g-col">
 **STR**: 8 **DEX**: 10 **CTRL**: 14  <br>
 **HP**: 3
 
@@ -251,13 +243,9 @@ Possible solutions:
 
 1. Provide paper to type out its message.
 2. Watch the keys and note the spelt out words.
-
-Ritual step:
-
-> “The fifth step is to recite a heptasylabillic poem.”
 </div>
 <div class="g-col">
-
+![](images/guillotined/Typewriter_head_polaroid.png){style="rotate: -6.5deg"}
 </div>
 </div>
 
@@ -265,7 +253,7 @@ Ritual step:
 
 <div class="grid-container">
 <div class="g-col">
-![](images/witchers_wood.png)
+![](images/witchers_wood.png){style="rotate: 2.5deg"}
 
 </div>
 <div class="g-col">

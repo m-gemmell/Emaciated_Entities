@@ -32,7 +32,7 @@ Possible solutions:
 2. Repair rotary phone.
 </div>
 <div class="g-col">
-
+![](images/guillotined/Rotary_phone_head_polaroid.png){style="rotate: 8deg"}
 </div>
 </div>
 
@@ -57,7 +57,7 @@ Possible solutions:
 2. Watch the keys and note the spelt out words.
 </div>
 <div class="g-col">
-
+![](images/guillotined/Typewriter_head_polaroid.png){style="rotate: -6.5deg"}
 </div>
 </div>
 
@@ -82,7 +82,7 @@ Possible solutions:
 2. Physically spin the record in reverse.
 </div>
 <div class="g-col">
-
+![](images/guillotined/Gramophone_head_polaroid.png){style="rotate: 5.5deg"}
 </div>
 </div>
 
@@ -107,7 +107,7 @@ Possible solutions:
 2. Stop its production of steam so it can spot trains again.
 </div>
 <div class="g-col">
-
+![](images/guillotined/Steam_whistle_head_polaroid.png){style="rotate: -8.5deg"}
 </div>
 </div>
 
@@ -133,7 +133,7 @@ Possible solutions:
 2. Give them a different colour of chalk to write on their face with.
 </div>
 <div class="g-col">
-
+![](images/guillotined/Chalkboard_head_polaroid.png){style="rotate: 5deg"}
 </div>
 </div>
 
@@ -158,7 +158,7 @@ Possible solutions:
 2. Percussive maintenance, reduce its STR stat by any amount.
 </div>
 <div class="g-col">
-
+![](images/guillotined/CRT_TV_head_polaroid.png){style="rotate: -3deg"}
 </div>
 </div>
 

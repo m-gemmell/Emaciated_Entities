@@ -2,13 +2,6 @@
 
 The ritual must be completed at The Bell to escape the gardens.
 
-::: {.yellow icon=false}
-## STress
-Even when completing the ritual, anyone who strikes the [bell](/the_toll_of_unmeaning/starting_location.qmd#the-old-bell) suffers 1 stress per ring (one stability negates this).
-:::
-
-__Note:__ 
-
 To discover the 7 steps of the ritual the investigators must track down each of [The Guillotined](/the_toll_of_unmeaning/the_guillotined.qmd) and figure out how to communicate with them.
 Ensure you give the investigators the Ritual Step exactly as written below in the double quotes.
 
@@ -44,4 +37,23 @@ Heptasylabillic poem: each line of verse has seven syllables.
 >
 > -- <cite>[Steam Whistle Head](/the_toll_of_unmeaning/the_guillotined.qmd#steam-whistle-head)</cite>
 
+After the investigators have started and then ended what they believe to be the ritual the scenario will be near an end.
+What happens afterwards is determined by if the completed it correctly or not.
 
+::: {.yellow icon=false}
+## Stress
+Even when completing the ritual, anyone who strikes the [bell](/the_toll_of_unmeaning/starting_location.qmd#the-old-bell) suffers 1 stress per ring (one stability negates this).
+:::
+
+## Correct completion
+
+If completed correctly the investigators and other humans will be able to escape the gardens.
+The gardens will return to normal.
+
+However, the Guillotined will not fully return to normal.
+Though the will regain their minds back their original bodies will not return.
+
+## Incorrect completion
+
+Ask each player what head their investigator will gain as they become a new Guillotined.
+The cycle begins anew.

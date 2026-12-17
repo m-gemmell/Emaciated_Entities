@@ -9,7 +9,7 @@ The 10 west locations can only be accessed through the [Gilbury Bridge](/the_tol
 
 <div class="grid-container">
 <div class="g-col">
-![](images/augustinii_corner.png)
+![](images/augustinii_corner.png){style="rotate: 1.2deg"}
 </div>
 <div class="g-col">
 An intersection of 2 paths, a part of the gardens forgotten by visitors and staff alike. 
@@ -50,13 +50,9 @@ Possible solutions:
 
 1. Clean the chalkboard.
 2. Give them a different colour of chalk to write on their face with.
-
-Ritual step:
-
-> “The sixth step is to draw 7 concentric rings below the bell.”
 </div>
 <div class="g-col">
-
+![](images/guillotined/Chalkboard_head_polaroid.png){style="rotate: 5deg"}
 </div>
 </div>
 
@@ -64,7 +60,7 @@ Ritual step:
 
 <div class="grid-container">
 <div class="g-col">
-![](images/boardwalk.png)
+![](images/boardwalk.png){style="rotate: -1.3deg"}
 </div>
 <div class="g-col">
 A curling boardwalk over a dreaded bog. 
@@ -78,7 +74,7 @@ From below the creaking wood comes the whispers of dead loved ones speaking in u
 
 <div class="grid-container">
 <div class="g-col">
-![](images/bog_garden.png)
+![](images/bog_garden.png){style="rotate: 2.8deg"}
 </div>
 <div class="g-col">
 The Bog Gardens are obscured in a steamy mist accompanied by an echoing whistle.
@@ -111,13 +107,9 @@ Possible solutions:
 
 1. Bring onto the mini train to hear the Ritual Step in the form of a train announcement.
 2. Stop its production of steam so it can spot trains again.
-
-Ritual step:
-
-> “The seventh step is for the bell to be rung seven times.”
 </div>
 <div class="g-col">
-
+![](images/guillotined/Steam_whistle_head_polaroid.png){style="rotate: -8.5deg"}
 </div>
 </div>
 
@@ -126,7 +118,7 @@ Ritual step:
 
 <div class="grid-container">
 <div class="g-col">
-![](images/domesday_yew.png){width="500"}
+![](images/domesday_yew.png){style="rotate: -1.6deg"}
 
 </div>
 <div class="g-col">
@@ -166,7 +158,7 @@ When touching/hitting a target with the club the wielder learns the name of the 
 
 <div class="grid-container">
 <div class="g-col">
-![](images/dragonfly_pond.png)
+![](images/dragonfly_pond.png){style="rotate: 0.8deg"}
 
 </div>
 <div class="g-col">
@@ -183,10 +175,10 @@ The television topped individual sways their hands as if orchestrating the perfo
 </div>
 </div>
 
-<div class="grid-text-pic">
-<div class="g-col">
 ### CRT TV head
 
+<div class="grid-text-pic">
+<div class="g-col">
 __STR__: 12 __DEX__: 14 __CTRL__: 6<br>
 __HP__: 6
 
@@ -202,13 +194,9 @@ Possible solutions:
 
 1. Create a makeshift antenna (metal hanger, paperclips etc) and attach onto the TV.
 2. Percussive maintenance, reduce its STR stat by any amount.
-
-Ritual step:
-
-> “The second step is for everyone to touch the ground seven times.”
 </div>
 <div class="g-col">
-
+![](images/guillotined/CRT_TV_head_polaroid.png){style="rotate: -3deg"}
 </div>
 </div>
 
@@ -216,7 +204,7 @@ Ritual step:
 
 <div class="grid-container">
 <div class="g-col">
-![](images/jubilee_pond.png)
+![](images/jubilee_pond.png){style="rotate: -2.1deg"}
 
 </div>
 <div class="g-col">
@@ -240,7 +228,7 @@ Drag (d6, *targets DEX*)
 
 <div class="grid-container">
 <div class="g-col">
-![](images/mirror_ponds.png)
+![](images/mirror_ponds.png){style="rotate: 0.5deg"}
 </div>
 <div class="g-col">
 Two pond lay side by side, mirror images of the other yet ever connected by a small channel . 
@@ -256,7 +244,7 @@ A place of serenity where one can drink without being accosted by their own refl
 
 <div class="grid-container">
 <div class="g-col">
-![](images/nyssa_collection.png)
+![](images/nyssa_collection.png){style="rotate: -0.5deg"}
 </div>
 <div class="g-col">
 A collection of trees surround this three way equilateral intersection.
@@ -278,7 +266,7 @@ The leaves gently glide down forming a perfectly circular pitch of red upon the 
 
 <div class="grid-container">
 <div class="g-col">
-![](images/rock_garden.png)
+![](images/rock_garden.png){style="rotate: 1.6deg"}
 
 </div>
 <div class="g-col">
@@ -305,7 +293,7 @@ Unmoors the things that can hear it from reality (d6 stress, *blast*).
 
 <div class="grid-container">
 <div class="g-col">
-![](images/train_station.png)
+![](images/train_station.png){style="rotate: -0.9deg"}
 
 </div>
 <div class="g-col">

@@ -8,14 +8,17 @@ Additionally, ask the following questions, allowing a different players to answe
 - What strange event occurred in the location leading to the death of the important person?
 - How did the investigator who has the connection with Issy solve this strange event?
 
-## Other connections
+## Bell buddies
 
-Optionally, the other investigators can each have one connection with one of the [The Guillotined](/the_toll_of_unmeaning/the_guillotined.qmd), knowing them before their transformation. 
+Optionally, the other investigators can each have one connection with one of the below Bell Buddies (now transformed into [The Guillotined](/the_toll_of_unmeaning/the_guillotined.qmd)), knowing them before their transformation. 
 Don't let the player know what they have become.
 
 Connections can include: relations, current or previous relationships, work colleague, and/or fan.
 
-### Almon 
+
+<div class="grid-text-pic">
+<div class="g-col">
+### Almon
 
 (he/him)
 
@@ -24,8 +27,17 @@ An old american pensioner who served in Vietnam. They are often seen at the pub 
 He came to see the bell thinking it was a Bell UH-1 Iroquois (American military helicopter first used in combat operations during the Vietnam War).
 
 Now the [Rotary phone head](/the_toll_of_unmeaning/the_guillotined.qmd#rotary-phone-head).
+</div>
+<div class="g-col">
+![](images/guillotined/Almon_polaroid.png){style="rotate: 0.8deg"}
+</div>
+</div>
 
-### Chris 
+
+
+<div class="grid-text-pic">
+<div class="g-col">
+### Chris
 
 (he/him)
 
@@ -34,7 +46,15 @@ An anxious analog tech hipster. Whilst not working on his history PhD at his pre
 He is __Jamie's__ PhD student and followed her to see the bell.
 
 Now the [Typewriter head](/the_toll_of_unmeaning/the_guillotined.qmd#typewriter-head).
+</div>
+<div class="g-col">
+![](images/guillotined/Chris_polaroid.png){style="rotate: -0.65deg"}
+</div>
+</div>
 
+
+<div class="grid-text-pic">
+<div class="g-col">
 ### Emile 
 
 (he/him)
@@ -44,6 +64,15 @@ A famous folk musician known for his brilliance. He has taken to angrily complai
 Wanted to record the sound of the bell for his new album. 
 
 Now the [Gramophone head](/the_toll_of_unmeaning/the_guillotined.qmd#gramophone-head).
+</div>
+<div class="g-col">
+![](images/guillotined/Emile_polaroid.png){style="rotate: 0.55deg"}
+</div>
+</div>
+
+
+<div class="grid-text-pic">
+<div class="g-col">
 
 ### Georgina 
 
@@ -54,7 +83,17 @@ A train spotting enthusiast she finds it hard to focus on other things. She rece
 Initially interested in the miniature train at Oxbury gardens she became strangely enamoured by the bell.
 
 Now the [Steam whistle head](/the_toll_of_unmeaning/the_guillotined.qmd#steam-whistle-head).
+</div>
+<div class="g-col">
+![](images/guillotined/Georgina_polaroid.png){style="rotate: -0.85deg"}
+</div>
+</div>
 
+
+
+
+<div class="grid-text-pic">
+<div class="g-col">
 ### Jamie 
 
 (she/her)
@@ -64,7 +103,15 @@ A professor of history, specifically looking at how bells were used throughout h
 Came to study the bell to try to discern its origin. Brought __Chris__ their PhD student along.
 
 Now the [Chalkboard head](/the_toll_of_unmeaning/the_guillotined.qmd#chalkboard-head).
+</div>
+<div class="g-col">
+![](images/guillotined/Jamie_polaroid.png){style="rotate: 0.5deg"}
+</div>
+</div>
 
+
+<div class="grid-text-pic">
+<div class="g-col">
 ### Julie 
 
 (she/her)
@@ -74,3 +121,10 @@ An influencer fitness instructor known for using lively folktronic music in her 
 When she heard __Emile__ was going to view the bell she jumped at the opportunity to meet her hero.
 
 Now the [CRT TV head](/the_toll_of_unmeaning/the_guillotined.qmd#crt-tv-head).
+</div>
+<div class="g-col">
+![](images/guillotined/Julie_polaroid.png){style="rotate: -0.3deg"}
+</div>
+</div>
+
+

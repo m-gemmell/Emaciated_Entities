@@ -6,7 +6,7 @@ Once all the East locations have been entered at least once use the below locati
 
 <div class="grid-container">
 <div class="g-col">
-![](images/gilbury_bridge.png)
+![](images/gilbury_bridge.png){style="rotate: -3deg"}
 
 </div>
 <div class="g-col">

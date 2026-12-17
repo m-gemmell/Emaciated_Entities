@@ -6,7 +6,7 @@ To start the mystery Issy brings the investigators to the ["The Old Bell" locati
 
 <div class="grid-container">
 <div class="g-col">
-![](images/bell.png)
+![](images/bell.png){style="rotate: 1.8deg"}
 </div>
 <div class="g-col">
 An old metal bell hangs off a tree with a thick rusted chain. Below the bell are seven concentric rings like ripples in the dirt. 6 sets of footprint leading away from the bell scar the once perfect circles.
@@ -29,3 +29,5 @@ Punch (d4)
 
 - Chatty Irish groundskeeper.
 - Creates messes she gets others to clean up.
+- Has a polaroid camera
+  - She can share polaroids of the [Bell buddies](/the_toll_of_unmeaning/connections.qmd#bell-buddies)
