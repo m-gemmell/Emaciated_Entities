@@ -1,6 +1,6 @@
 # Locations summary
 
-This page contains the locations for this mystery's [Sticky Crawl](/sticky_crawl/sticky_crawl.qmd).
+This page contains the locations for this mystery's [Sticky Crawl](/sticky_crawl/sticky_crawl.qmd) (please see linked page for instruction on running a sticky crawl).
 
 ## The bell tolls for thee
 
@@ -18,8 +18,22 @@ In this mystery there are East and West locations.
 
 The investigators will start by investigating the [East locations](/the_toll_of_unmeaning/east_locations.qmd). Once they have discovered all the [East locations](/the_toll_of_unmeaning/east_locations.qmd) they will discover the [Gilbury Bridge](/the_toll_of_unmeaning/bridge.qmd) that leads to the [West locations](/the_toll_of_unmeaning/west_locations.qmd).
 
-The exits of [East locations](/the_toll_of_unmeaning/east_locations.qmd) cannot be used to move directly to [West locations] or vice versa.
+The exits of [East locations](/the_toll_of_unmeaning/east_locations.qmd) cannot be used to move directly to [West locations](/the_toll_of_unmeaning/west_locations.qmd) or vice versa.
 
-When investigators try to use an exit and there are no valid locations left in the pool, or the connection is invalid (i.e. an [East location](/the_toll_of_unmeaning/east_locations.qmd) to a [West location](/the_toll_of_unmeaning/west_locations.qmd)) they do not move normally. Instead, the Investigators move to a random valid location with an empty exit and they each suffer one stress. The 2 exits become connected.
+When investigators try to use an exit and there are no valid locations left in the pool, or the connection is invalid (i.e. an [East location](/the_toll_of_unmeaning/east_locations.qmd) to a [West location](/the_toll_of_unmeaning/west_locations.qmd)) they do not move normally. Instead, the Investigators each suffer one stress remaining in the location.
 
+## Breaking the rules
 
+The [Sticky crawl](/sticky_crawl/sticky_crawl.qmd) is a nice set of rules but feel free to break them.
+Two examples are below.
+
+### Change the layout
+
+If the investigators discover all the Guillotined in one part but there are plenty of other locations to discover you could clear the sticky crawl.
+Then randomly bring out the rest of the locations (ignoring previously discovered locations) until they have used them all.
+At that point they will find the Bell (east locations) or the Bridge (west locations).
+
+### Ignore locations
+
+Alternatively, if the players have found all the Guillotined in the east locations you can allow them to quickly skip back to the bell where Issy will point the way to the bridge which they can then immediately find.
+This will help shorten the session if time is an issue.

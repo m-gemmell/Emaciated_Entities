@@ -1,0 +1,35 @@
+# Misc
+
+## Tools
+
+Tools used by Matthew R. Gemmell:
+
+- [Quarto](https://quarto.org/) for creating this website through a markdown language
+  - Check out my brief [Quarto guide](https://m-gemmell.github.io/quarto_guide/)
+- [Sass](https://sass-lang.com/) for website customisation
+- [GIMP](https://www.gimp.org/) for image creation
+
+[Github repo for this site](https://github.com/m-gemmell/Emaciated_Entities)
+
+## Fonts
+
+All fonts are open source and from [google fonts](https://fonts.google.com/)
+
+They include:
+
+- [Cabin](https://fonts.google.com/specimen/Cabin?preview.script=Latn)
+- [Cabin Sketch](https://fonts.google.com/specimen/Cabin+Sketch?preview.script=Latn)
+- [Schoolbell](https://fonts.google.com/specimen/Schoolbell?preview.script=Latn)
+
+## Inspirations
+
+- [The Chair by Emo Sludge](https://emosludge.itch.io/the-chair)
+- Teaching multinational biology students how to carry out bioinformatics analysis with a Northern Irish accent
+- [Exbury gardens](https://duckduckgo.com/?t=chromess&q=exbury+gardens&ia=web) and its [Burmese Bell](https://www.waymarking.com/waymarks/WM6B6G_Burmese_Bell_Exbury_Gardens_Exbury_South_Hampshire_UK)
+- [A Portuguese cannon with Burmese engravings in Edinburgh](https://www.warmemorialsonline.org.uk/memorial/220937/)
+
+## License
+
+Emaciated Entities is an independent production by Matthew R. Gemmell and is not affiliated with Goblin Archives LLC. It is published under the [Liminal Horror Third Party License](https://liminalhorrorrpg.com/3pp/).
+
+Liminal Horror is copyright by Goblin Archives LLC.

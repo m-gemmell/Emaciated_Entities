@@ -1,5 +1,8 @@
 # Intro
 
+![](images/guillotined/All_guillotined_transparent.png){style=""}
+
+
 Something terrible has occurred at Oxbury Gardens, a British garden attraction in the New Forest (South English coast).
 The groundskeeper, Issy (she/her) (Issabella), has recruited the investigators to help. 
 She let six individuals enter the gardens after dark.
@@ -12,14 +15,48 @@ Not wanting to phone the cops because she shouldn't have let people in after dar
 Once the investigators have arrived at the [Old Bell](/the_toll_of_unmeaning/locations.qmd#the-old-bell) they wil not be able to escape the gardens until they have completed [The Bell Ritual](/the_toll_of_unmeaning/the_bell_ritual.qmd).
 To complete the ritual they must find [The Guillotined](/the_toll_of_unmeaning/the_guillotined.qmd) and help them communicate to acquire the ritual steps.
 
+## What is this scenario
+
+This scenario takes place in an english garden with a randomly generated layout with bespoke "rooms".
+The investigators will need to navigate the gardens to find six changed individuals and solve or break these "puzzles".
+
+I estimate the scenarios to take between 2.5 and 5 hours.
+It will be on the shorter end if the players solely focus on solving the scenario (game playing for lack of a better term) and you do not use all the locations.
+It will be longer if all locations are used and if the players engage in more roleplaying.
+
+The scenario contains: Body horror, plant horror, an insufferable Irish woman, and the fear that you can never truly communicate with others due to cultural, language, emotional, psychological, and anatomical differences.
+
 ## Sections
 
 The sections of this mystery are:
 
 - [Prelude](/the_toll_of_unmeaning/prelude.qmd): Narration prelude to set the scene.
-- [Connections](/the_toll_of_unmeaning/connections.qmd): Information on Issy and the humans The Guillotined used to be so the investigators can have connections to them.
+- [Connections](/the_toll_of_unmeaning/connections.qmd): Information on Issy and the 6 "Bell buddies", the humans The Guillotined used to be so the investigators can have connections to them.
 - [The Bell ritual](/the_toll_of_unmeaning/the_bell_ritual.qmd): The ritual the investigators must perform to escape the garden.
 - [The Guillotined](/the_toll_of_unmeaning/the_guillotined.qmd): The six changed individuals. The investigators must track them down, extract the ritual steps from them, and not become their prey.
-- [Fallouts](/the_toll_of_unmeaning/fallouts.qmd): The mystery specific fallouts.
+- [Fallouts](/the_toll_of_unmeaning/fallouts.qmd): 12 fallouts for the scenario, six for the bell and six for the gardens.
 - [Locations](/the_toll_of_unmeaning/locations.qmd): The locations for this mystery's [sticky crawl](/sticky_crawl/sticky_crawl.qmd).
+- [Ringers](/the_toll_of_unmeaning/ringers.qmd): 7 pregens for the scenario.
 
+## Player page info
+
+A separate page is available for the facilitator/GM to share with their players. 
+It contains collapsed drop down boxes of:
+
+- Pregens
+- Polaroids of the Bell buddies
+- Polaroids of the Guillotined
+- The fallouts
+- Items
+
+[Toll of unmeaning player info](/the_toll_of_unmeaning/player_info.qmd)
+
+## Credits & misc
+
+Writing and sticky note art created by [Matthew R. Gemmell](https://m-gemmell.github.io/)
+
+Polaroid art of The Bell Buddies & The Guillotined created by [Roque Romero](https://www.roqueromero.com/)
+
+No generative AI was used.
+
+Further info: [Misc](/the_toll_of_unmeaning/misc.qmd)

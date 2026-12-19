@@ -263,6 +263,147 @@ Fan of **Emile**: A famous folk musician known for his brilliance. You love his 
 - Packet of biscuits
 :::
 
+## Polaroids of Bell buddies
+
+<div class="grid-container-two-equal">
+<div class="g-col">
+
+::: {.yellow icon=false collapse="true"}
+## Almon
+![](images/guillotined/Almon_polaroid.png){style="rotate: 0.8deg"}
+:::
+</div>
+<div class="g-col">
+
+::: {.yellow icon=false collapse="true"}
+## Chris
+![](images/guillotined/Chris_polaroid.png){style="rotate: -0.65deg"}
+:::
+</div>
+</div>
+
+<div class="grid-container-two-equal">
+<div class="g-col">
+
+::: {.yellow icon=false collapse="true"}
+## Emile
+![](images/guillotined/Emile_polaroid.png){style="rotate: 0.55deg"}
+:::
+</div>
+<div class="g-col">
+
+::: {.yellow icon=false collapse="true"}
+## Georgina
+![](images/guillotined/Georgina_polaroid.png){style="rotate: -0.85deg"}
+:::
+</div>
+</div>
+
+<div class="grid-container-two-equal">
+<div class="g-col">
+
+::: {.yellow icon=false collapse="true"}
+## Jamie
+![](images/guillotined/Jamie_polaroid.png){style="rotate: 0.5deg"}
+:::
+</div>
+<div class="g-col">
+
+::: {.yellow icon=false collapse="true"}
+## Julie
+![](images/guillotined/Julie_polaroid.png){style="rotate: -0.3deg"}
+:::
+</div>
+</div>
+
+## Items
+
+<div class="grid-container-two-equal">
+<div class="g-col">
+::: {.yellow icon=false collapse="true"}
+## Frozen petal
+
+Provides 1 stability whilst in a character’s inventory. If the character reaches 0 STR the Frozen petal disintegrates and the character does not die, instead healing to a total of 1 STR.
+:::
+</div>
+<div class="g-col">
+
+::: {.yellow icon=false collapse="true"}
+## Domesday club
+
+A perfectly preserved Norman wooden club (d6). When touching/hitting a target with the club the wielder learns the name of the target and how much taxes they owe.
+:::
+</div>
+</div>
+
+<div class="grid-container-two-equal">
+<div class="g-col">
+::: {.yellow icon=false collapse="true"}
+## Golden bell
+A hand bell of gold and teak. Ringing the bell lets out a sharp piercing ring that is only heard by other world entities/monsters and the transformed (those with 3 or more fallouts). Unmoors the things that can hear it from reality (d6 stress, blast).
+:::
+</div>
+<div class="g-col">
+
+</div>
+</div>
+
+
+
+
+## Other polaroids
+
+<div class="grid-container-two-equal">
+<div class="g-col">
+
+::: {.yellow icon=false collapse="true"}
+## Rotary phone
+![](images/guillotined/Rotary_phone_head_polaroid.png){style="rotate: 8deg"}
+:::
+</div>
+<div class="g-col">
+
+::: {.yellow icon=false collapse="true"}
+## Typewriter
+![](images/guillotined/Typewriter_head_polaroid.png){style="rotate: -6.5deg"}
+:::
+</div>
+</div>
+
+<div class="grid-container-two-equal">
+<div class="g-col">
+
+::: {.yellow icon=false collapse="true"}
+## Gramophone
+![](images/guillotined/Gramophone_head_polaroid.png){style="rotate: 5.5deg"}
+:::
+</div>
+<div class="g-col">
+
+::: {.yellow icon=false collapse="true"}
+## Steam whistle
+![](images/guillotined/Steam_whistle_head_polaroid.png){style="rotate: -8.5deg"}
+:::
+</div>
+</div>
+
+<div class="grid-container-two-equal">
+<div class="g-col">
+
+::: {.yellow icon=false collapse="true"}
+## Chalkboard
+![](images/guillotined/Chalkboard_head_polaroid.png){style="rotate: 5deg"}
+:::
+</div>
+<div class="g-col">
+
+::: {.yellow icon=false collapse="true"}
+## CRT TV
+![](images/guillotined/CRT_TV_head_polaroid.png){style="rotate: -3deg"}
+:::
+</div>
+</div>
+
 ## Fallouts
 
 <div class="grid-container-two-equal">

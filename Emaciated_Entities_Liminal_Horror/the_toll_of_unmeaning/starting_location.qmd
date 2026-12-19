@@ -31,3 +31,4 @@ Punch (d4)
 - Creates messes she gets others to clean up.
 - Has a polaroid camera
   - She can share polaroids of the [Bell buddies](/the_toll_of_unmeaning/connections.qmd#bell-buddies)
+  - Polaroids in [player info](/the_toll_of_unmeaning/player_info.qmd)

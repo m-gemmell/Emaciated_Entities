@@ -4,8 +4,6 @@ There are 2 sets of fallouts for this scenario: **Bell fallouts** and **Garden f
 If a character gains a fallout due to one of [the guillotined](/the_toll_of_unmeaning/the_guillotined.qmd) or the bell please use the **Bell fallouts**.
 If a character gains a fallout from something else in the gardens please use the **Garden fallouts**.
 
-Below is a D6 list of Fallouts to be used for the mystery [Why does the bell toll?](/the_toll_of_unmeaning/mystery_intro.qmd) or when forces of "The Toll of Unmeaning" are encountered in other sessions/mysteries.
-
 ::: {.yellow icon=false}
 ## Repeat fallouts
 If a fallout is rolled that another character has previously gained then reroll on the table.
